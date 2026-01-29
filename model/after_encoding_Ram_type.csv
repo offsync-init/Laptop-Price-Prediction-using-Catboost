@@ -1,0 +1,702 @@
+,brand,spec_rating,processor,CPU,Ram,Ram_type,ROM,ROM_type,GPU,warranty,price,gpu_brands
+364,Samsung,80.0,13th Gen Intel Core i7 1360P,"12 Cores (4P + 8E), 16 Threads",16,DDR5,512,SSD,Intel Iris Xe Graphics,1,163990,intel
+886,Acer,69.32352941176471,13th Gen Intel Core i3 1315U,"Hexa Core (2P + 4E), 8 Threads",16,LPDDR4X,512,SSD,Intel Integrated UHD,1,49990,intel
+788,Dell,67.0,12th Gen Intel Core i7 1255U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,512,SSD,Intel Iris Xe Graphics,1,94990,intel
+871,Dell,66.0,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",8,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,93990,intel
+438,Lenovo,64.0,5th Gen AMD Ryzen 5  5500U,"Hexa Core, 12 Threads",8,DDR4,512,SSD,AMD Radeon,1,39900,amd
+494,Samsung,62.0,12th Gen Intel Core i5 1240P,"12 Cores (4P + 8E), 16 Threads",8,LPDDR4x,512,SSD,4GB Intel Arc A350M Graphics,1,78990,intel
+541,Dell,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,38990,intel
+766,HP,66.0,7th Gen AMD Ryzen 5 7530U,"Hexa Core, 12 Threads",16,LPDDR5,512,SSD,AMD Radeon AMD,1,85490,amd
+627,Asus,64.0,12th Gen Intel Core i7 12700H ,20 Threads,16,DDR5,1024,SSD,4GB NVIDIA GeForce RTX 3050,1,90990,nvidia
+810,Acer,69.32352941176471,11th Gen Intel Core i5  1135G7,"Quad Core, 8 Threads",8,DDR4,512,SSD,Intel Iris Xe Graphics,1,39990,intel
+384,Asus,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel Integrated Intel UHD,1,31990,intel
+560,Lenovo,77.0,5th Gen AMD Ryzen 7 5800H,"Octa Core, 16 Threads",16,DDR4,512,SSD,6GB NVIDIA GeForce RTX 3060,1,103395,nvidia
+303,HP,70.0,13th Gen Intel Core i7 1355U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR5,1024,SSD,Intel Iris X Graphics,1,116990,intel
+435,Asus,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel Integrated Intel UHD,1,37990,intel
+358,Asus,70.0,7th Gen AMD Ryzen 7 7730U,"Octa Core, 16 Threads",16,LPDDR4X,512,SSD,AMD Radeon AMD,1,90990,amd
+297,HP,69.0,13th Gen Intel Core i5 1340P,"12 Cores (4P + 8E), 16 Threads",16,DDR4,512,SSD,Intel Iris Xe Graphics,1,80490,intel
+725,Acer,80.0,7th Gen AMD Ryzen 7 7840HS,"Octa Core, 16 Threads",16,DDR5,512,SSD,8GB NVIDIA GeForce RTX 4060,1,129990,nvidia
+781,Asus,83.0,7th Gen AMD Ryzen 9 7940HS,"Octa Core, 16 Threads",16,DDR5,1024,SSD,6GB NVIDIA GeForce RTX 4050,1,163999,nvidia
+8,Asus,64.0,12th Gen Intel Core i5 12500H,"12 Cores (4P + 8E), 16 Threads",8,DDR4,512,SSD,Intel Iris Xe,1,48990,intel
+216,HP,72.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",16,DDR4,1024,SSD,4GB NVIDIA GeForce RTX 2050,1,64990,nvidia
+159,Asus,64.0,12th Gen Intel Core i5 12500H ,"12 Cores (4P + 8E), 16 Threads",16,DDR4,512,SSD,Intel Iris Xe,1,60539,intel
+341,Asus,64.0,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR5,512,SSD,Intel Integrated Intel Iris Xe Graphics,1,79990,intel
+104,Xiaomi,65.0,11th Gen Intel Core i5 11300H ,"Quad Core, 8 Threads",16,DDR4,512,SSD,Intel Iris Xe Graphics,1,46990,intel
+257,Asus,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,256,SSD,Intel Integrated UHD,1,31990,intel
+392,Asus,69.32352941176471,7th Gen AMD Ryzen 5 7520U,"Quad Core, 8 Threads",16,LPDDR5,512,SSD,AMD Radeon AMD,1,50760,amd
+370,Samsung,74.0,13th Gen Intel Core i5 1340P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,155990,intel
+369,Samsung,81.0,13th Gen Intel Core i7 1360P,"12 Cores (4P + 8E), 16 Threads",16,DDR5,1024,SSD,Intel Iris Xe Graphics,1,179990,intel
+739,HP,69.32352941176471,12th Gen Intel Core i9 12900H,"14 Cores (6P + 8E), 20 Threads",32,DDR5,1024,SSD,12GB NVIDIA GeForce RTX 3080 Ti,1,390914,nvidia
+734,HP,69.32352941176471,Intel Pentium Silver   N6000 ,"Quad Core, 4 Threads",8,DDR4,512,SSD,Intel Integrated UHD Graphics,1,29999,intel
+309,Lenovo,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel Integrated UHD,1,34099,intel
+2,Acer,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel Iris Xe Graphics,1,26990,intel
+338,HP,69.32352941176471,7th Gen AMD Ryzen 3 7320U,"Quad Core, 8 Threads",8,LPDDR5,512,SSD,AMD Radeon AMD,1,34250,amd
+493,Samsung,69.32352941176471,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR4X,512,SSD,Intel Integrated Iris Xe,1,64490,intel
+451,Acer,66.0,12th Gen Intel Core i5 1240P,"12 Cores (4P + 8E), 16 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce RTX 2050,1,52128,nvidia
+684,HP,86.0,13th Gen Intel Core i9 13900HX,"24 Cores (8P + 16E), 32 Threads",32,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4070,1,270129,nvidia
+162,Dell,69.0,13th Gen Intel Core i5 13450HX,"10 Cores (6P + 4E), 16 Threads",8,DDR5,512,SSD,6GB NVIDIA GeForce RTX 3050,1,74990,nvidia
+844,HP,70.0,11th Gen Intel Core i5 11400H ,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce GTX 1650 ,1,57990,nvidia
+833,LG,75.0,7th Gen AMD Ryzen 7 7730U,"Octa Core, 16 Threads",16,DDR4,512,SSD,AMD Radeon 7 Graphics,1,89799,amd
+800,Lenovo,62.0,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel UHD,1,49999,intel
+386,Asus,75.0,13th Gen Intel Core i5 1340P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,94490,intel
+848,Lenovo,64.0,11th Gen Intel Core i5 1135G7,"Quad Core, 8 Threads",16,DDR4,512,SSD,Intel Iris Xe Graphics,3,74000,intel
+790,HP,69.32352941176471,7th Gen AMD Ryzen 5 7520U,"Quad Core, 8 Threads",8,LPDDR5,512,SSD,AMD Radeon AMD,1,46990,amd
+529,Lenovo,69.32352941176471,7th Gen AMD Ryzen 5 7520U ,"Quad Core, 8 Threads",8,DDR5,512,SSD,AMD Radeon Graphics,1,36990,amd
+397,Asus,64.0,7th Gen AMD Ryzen 5 7530U,"Hexa Core, 12 Threads",16,DDR4,512,SSD,AMD Radeon AMD,1,59990,amd
+499,Samsung,72.0,12th Gen Intel Core i7 1260P ,"Octa Core, 16 Threads",16,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,112990,intel
+660,HP,63.0,7th Gen Amd Ryzen 5 7535HS,"Hexa Core, 12 Threads",8,DDR5,512,SSD,4GB NVIDIA GeForce RTX 2050,1,58990,nvidia
+219,Dell,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel Integrated UHD,1,40990,intel
+441,Asus,85.0,6th Gen AMD Ryzen 9  6900HX,"Octa Core, 16 Threads",32,DDR5,2048,SSD,16GB NVIDIA GeForce RTX 3080 Ti,1,339990,nvidia
+81,HP,70.0,7th Gen AMD Ryzen 5 7535HS,"Hexa Core, 12 Threads",8,DDR5,512,SSD,4GB NVIDIA GeForce RTX 2050,1,55850,nvidia
+151,Acer,62.0,11th Gen Intel Core i5 1155G7,"Quad Core, 8 Threads",8,DDR4,512,SSD,Intel Iris Xe Graphics,1,39990,intel
+420,Lenovo,69.32352941176471,12th Gen Intel Core i7 12700H,"14 Cores (6P + 8E), 20 Threads",32,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 3070Ti,1,144990,nvidia
+815,MSI,77.0,7th Gen AMD Ryzen 7  7735HS,"Octa Core, 16 Threads",16,DDR5,1024,SSD,6GB Nvidia GeForce RTX 4050,1,94990,nvidia
+709,Dell,85.0,13th Gen Intel Core i7 13700H,"14 Cores (6P + 8E), 20 Threads",16,DDR5,1024,SSD,6GB NVIDIA RTX 4050,1,256990,nvidia
+769,Dell,60.0,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,1024,Hard-Disk,Intel UHD Graphics,1,37990,intel
+701,Lenovo,67.0,7th Gen AMD Ryzen 5 7530U,"Hexa Core, 12 Threads",16,DDR4,512,SSD,AMD Radeon Graphics,1,57990,amd
+721,Asus,82.0,12th Gen Intel Core i7 12700H,"14 Cores (6P + 8E), 20 Threads",16,DDR4,1024,SSD,6GB NVIDIA GeForce RTX 4050,1,142990,nvidia
+809,MSI,78.0,7th Gen AMD Ryzen 7  7735HS,"Octa Core, 16 Threads",16,DDR5,1024,SSD,8GB Nvidia GeForce RTX 4060,1,104990,nvidia
+136,HP,69.32352941176471,Intel Celeron  N4500,"Dual Core, 2 Threads",4,LPDDR4x,128,Hard-Disk,Intel Integrated UHD Graphics,1,23990,intel
+775,MSI,79.0,13th Gen Intel Core i7 13620H,"10 Cores (6P + 4E), 16 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,2,171990,nvidia
+169,HP,62.0,5th Gen AMD Ryzen 5 5625U,"Hexa Core, 12 Threads",8,DDR4,512,SSD,AMD Radeon Graphics,1,52990,amd
+548,HP,80.0,13th Gen Intel Core i7 13700HX,"16 Cores (8P + 8E), 24 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,1,189999,nvidia
+57,HP,69.32352941176471,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel Iris Xe Graphics,1,51780,intel
+509,Lenovo,60.0,11th Gen Intel Core i5 1135G7,"Quad Core, 8 Threads",8,DDR4,512,SSD,Intel Integrated Iris Xe,1,47925,intel
+674,Dell,63.0,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel Iris Xe Graphics,1,58490,intel
+550,HP,70.0,7th Gen Amd Ryzen 7 7840H,"Octa Core, 16 Threads",16,LPDDR5x,1024,SSD,AMD Radeon 780M Graphics,1,99999,amd
+339,HP,71.0,13th Gen Intel Core i7 13700H,"14 Cores (6P + 8E), 20 Threads",16,DDR4,512,SSD,6GB NVIDIA GeForce RTX 4050,1,109990,nvidia
+460,Samsung,65.0,12th Gen Intel Core i7 1255U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR4,512,SSD,Intel Iris Xe Graphics,1,74990,intel
+209,Dell,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,35990,intel
+835,Dell,69.32352941176471,5th Gen AMD Ryzen 5  5500u,"Hexa Core, 12 Threads",8,DDR4,512,SSD,AMD Radeon,1,43490,amd
+829,LG,70.0,13th Gen Intel Core i5 1340P,"12 Cores (4P + 8E), 16 Threads",8,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,127000,intel
+711,Dell,65.0,11th Gen Intel Core i5 11320H,"Quad Core, 8 Threads",16,DDR4,512,SSD,2GB NVIDIA GeForce MX450,1,67999,nvidia
+479,Microsoft,69.32352941176471,3rd Gen AMD Ryzen 5  3580U,"Quad Core, 8 Threads",8,DDR4,128,SSD,AMD Radeon Vega 9,1,60390,amd
+574,HP,70.0,11th Gen Intel Core i5 1135G7,"Quad Core, 8 Threads",16,DDR4,512,SSD,Intel UHD Graphics,1,89999,intel
+62,Asus,75.0,12th Gen Intel Core i5 12500H,"12 Cores (4P + 8E), 16 Threads",16,DDR5,512,SSD,4GB NVIDIA GeForce RTX 3050,1,72990,nvidia
+203,HP,60.0,5th Gen AMD Ryzen 5  5500U ,"Hexa Core, 12 Threads",16,DDR4,512,SSD,AMD Radeon Graphics,1,41990,amd
+547,HP,78.0,13th Gen Intel Core i7 13700HX,"16 Cores (8P + 8E), 24 Threads",16,DDR5,512,SSD,6GB NVIDIA GeForce RTX 4050,1,169999,nvidia
+639,Fujitsu,65.0,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR5,512,SSD,Intel Iris Xe Graphics,2,69990,intel
+448,HP,69.32352941176471,3rd Gen AMD Athlon Silver 3050U,"Dual Core, 2 Threads",8,DDR4,512,SSD,AMD Radeon Graphics,1,29990,amd
+266,HP,62.0,5th Gen AMD Ryzen 5  5600H,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB AMD Radeon AMD Radeon RX 6500M,1,47990,amd
+868,Dell,69.32352941176471,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",8,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,64590,intel
+700,Acer,65.0,11th Gen Intel Core i5 1135G7,"Quad Core, 8 Threads",8,DDR4,512,SSD,2GB NVIDIA GeForce MX450,1,44990,nvidia
+391,Lenovo,66.0,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,45500,intel
+176,Acer,72.0,7th Gen AMD Ryzen 7 7735HS,"Octa Core, 16 Threads",16,DDR5,512,SSD,4GB NVIDIA GeForce RTX 3050,1,79990,nvidia
+442,HP,60.0,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel Integrated UHD,1,34999,intel
+307,Asus,69.32352941176471,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Integrated Intel Iris Xe Graphics,1,45990,intel
+462,HP,62.0,12th Gen Intel Core i5 1240P,"12 Cores (4P + 8E), 16 Threads",8,DDR4,512,SSD,Intel Iris Xe,1,61990,intel
+805,MSI,70.0,7th Gen AMD Ryzen 7 7735HS,"Octa Core, 16 Threads",16,DDR5,512,SSD,6GB NVIDIA GeForce RTX 3050,2,79990,nvidia
+92,Asus,72.0,11th Gen Intel Core i5 11400H ,"Hexa Core, 12 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 2050,1,59089,nvidia
+838,MSI,62.0,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",16,DDR4,512,SSD,Intel Integrated UHD,1,36990,intel
+185,MSI,79.0,12th Gen Intel Core i7 12650H,"10 Cores (6P + 4E), 16 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,2,102990,nvidia
+799,Dell,69.32352941176471,5th Gen AMD Ryzen 5 5500U,"Hexa Core, 12 Threads",8,DDR4,512,SSD,AMD Radeon Graphics,1,45499,amd
+71,Infinix,69.32352941176471,11th Gen Intel Celeron N5100,"Quad Core, 4 Threads",8,LPDDR4X,512,SSD,Intel Integrated UHD,1,23990,intel
+134,HP,67.0,5th Gen AMD Ryzen 5  5600H ,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB AMD Radeon RX 6500M Graphics,1,51499,amd
+528,Lenovo,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel Iris Xe Graphics,3,50000,intel
+755,Lenovo,69.32352941176471,7th Gen AMD Ryzen 3 7330U,"Quad Core, 8 Threads",8,DDR4,512,SSD,AMD Radeon AMD,1,38500,amd
+138,HP,70.0,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,1024,SSD,Intel Integrated Iris Xe,1,79990,intel
+168,Acer,78.0,13th Gen Intel Core i7 13700HX,"16 Cores (8P + 8E), 24 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,1,129999,nvidia
+30,Lenovo,60.0,6th Gen AMD Ryzen 5 6600H,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,56889,nvidia
+856,Dell,69.32352941176471,13th Gen Intel Core i7 1355U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,89990,intel
+197,HP,80.0,6th Gen AMD Ryzen 7  6800H,"Octa Core, 16 Threads",16,DDR5,512,SSD,8GB AMD Radeon RX 6650M,1,91990,amd
+301,Dell,69.32352941176471,7th Gen Amd Ryzen 5 7520U,"Quad Core, 8 Threads",8,LPDDR5,512,SSD,AMD Radeon Graphics,1,44500,amd
+795,HP,66.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,512,SSD,Intel Iris Xe Graphics,1,67990,intel
+374,HP,60.0,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel Integrated UHD,1,34999,intel
+143,Infinix,60.0,11th Gen Intel Core i5 1155G7,"Quad Core, 8 Threads",16,LPDDR4X,1024,SSD,Intel Integrated Iris Xe,1,37990,intel
+177,MSI,75.0,11th Gen Intel Core i7 11800H,"Octa Core, 16 Threads",16,DDR4,512,SSD,4GB NVIDIA Geforce RTX 3050,2,66490,nvidia
+7,Acer,63.0,13th Gen Intel Core i5 13420H,"Octa Core (4P + 4E), 12 Threads",16,DDR5,512,SSD,6GB NVIDIA GeForce RTX 4050,1,76990,nvidia
+583,Dell,69.32352941176471,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel Integrated Graphics ,1,61990,intel
+366,Samsung,71.0,13th Gen Intel Core i7 1360P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,139990,intel
+75,Dell,70.0,10th Gen Intel Core i7 10750H,"Hexa Core, 12 Threads",16,DDR4,512,SSD,4GB NVIDIA ,0,184999,nvidia
+620,Asus,63.0,5th Gen AMD Ryzen 5 5600HS,"Hexa Core, 12 Threads",16,DDR4,1024,SSD,4GB NVIDIA GeForce RTX 3050,1,66990,nvidia
+321,Asus,79.0,13th Gen Intel Core i9 13980HX,"24 Cores (8P + 16E), 32 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4070,1,209990,nvidia
+445,HP,65.0,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,1024,Hard-Disk,Intel Integrated UHD,1,41710,intel
+148,Dell,69.32352941176471,13th Gen Intel Core i3 1305U,"5 Cores (1P + 4E), 6 Threads",8,DDR4,1024,SSD,Intel Integrated UHD,1,44190,intel
+241,Lenovo,63.0,11th Gen Intel Core i5 1155G7,"Quad Core, 8 Threads",8,DDR4,512,SSD,Intel Iris Xe Graphics,1,41990,intel
+227,HP,76.0,7th Gen AMD Ryzen 7 7840HS,"Octa Core, 16 Threads",16,DDR5,1024,SSD,6GB NVIDIA GeForce RTX 4050,1,104990,nvidia
+532,Lenovo,69.32352941176471,7th Gen AMD Ryzen 3 7320U,"Quad Core, 8 Threads",8,LPDDR5,512,SSD,AMD Radeon 610M,1,32990,amd
+586,Lenovo,63.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel Integrated UHD,1,49989,intel
+135,Dell,68.0,5th Gen AMD Ryzen 5 5625U,"Hexa Core, 12 Threads",16,DDR4,512,SSD,AMD Radeon Graphics,1,50990,amd
+458,HP,64.0,12th Gen Intel Core i7 1255U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,1024,SSD,Intel Iris Xe Graphics,1,83149,intel
+476,Xiaomi,62.0,5th Gen AMD Ryzen 5  5500U ,"Hexa Core, 12 Threads",16,DDR4,512,SSD,AMD Radeon Graphics,1,48990,amd
+508,Dell,70.0,11th Gen Intel Core i5 11300H,"Quad Core, 8 Threads",16,DDR4,512,SSD,Intel Iris Xe Graphics,1,68000,intel
+43,Lenovo,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,256,SSD,Intel UHD Graphics ,1,41190,intel
+553,Lenovo,69.0,11th Gen Intel Core i5 11320H,"Quad Core, 8 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce GTX 1650,1,51990,nvidia
+111,MSI,75.0,13th Gen Intel Core i5 13500H,"12 Cores (4P + 8E), 16 Threads",32,DDR5,1024,SSD,6GB NVIDIA GeForce RTX 3050,2,88990,nvidia
+413,HP,71.0,12th Gen Intel Core i5 1230U,"10 Cores, 12 Threads",16,LPDDR4X,512,SSD,Intel Integrated Iris Xe,1,85490,intel
+58,Asus,71.0,11th Gen Intel Core i7 11800H,"Octa Core, 16 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050 Ti,1,68990,nvidia
+872,HP,65.0,5th Gen AMD Ryzen 5 5600H,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB AMD Radeon RX 5600M ,1,51990,amd
+340,HP,69.32352941176471,11th Gen Intel Core i3 1115G4 ,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel Integrated UHD Graphics,1,33990,intel
+489,Acer,86.0,12th Gen Intel Core i7 12700H,"14 Cores (6P + 8E), 20 Threads",32,LPDDR5,2048,SSD,8GB NVIDIA GeForce RTX 3070 Ti,1,146990,nvidia
+26,HP,69.32352941176471,3rd Gen AMD Athlon 3050U,"Dual Core, 2 Threads",4,DDR4,256,SSD,AMD Integrated,1,19850,amd
+600,HP,70.0,13th Gen Intel Core i7 1355U ,"10 Cores (2P + 8E), 12 Threads",16,DDR4,512,SSD,Intel Integrated Iris Xe,1,91590,intel
+421,Dell,69.32352941176471,11th Gen Intel Core i7 1185G7,"Quad Core, 8 Threads",16,DDR4,512,SSD,Intel Iris Xe Graphics,3,118499,intel
+426,Asus,62.0,12th Gen Intel Core i3 1220P,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel Integrated UHD,1,49990,intel
+53,Lenovo,62.0,5th Gen AMD Ryzen 3 5300U,"Quad Core, 8 Threads",8,DDR4,512,SSD,AMD Radeon Graphics,1,30849,amd
+399,Asus,69.32352941176471,7th Gen AMD Ryzen 5 7520U,"Quad Core, 8 Threads",8,LPDDR5,512,SSD,AMD Radeon AMD,1,44990,amd
+820,MSI,66.0,12th Gen Intel Core i5 1240P,"12 Cores (4P + 8E), 16 Threads",8,LPDDR5,512,SSD,Intel Integrated Iris Xe,2,77990,intel
+575,Asus,62.0,5th Gen AMD Ryzen 7 5800H,"Octa Core, 16 Threads",16,DDR4,1024,SSD,AMD Radeon Graphics,1,69990,amd
+271,Wings,69.32352941176471,11th Gen Intel Core i3 1125G4,"Quad Core, 8 Threads",8,LPDDR4,256,SSD,Intel Graphics,1,29990,intel
+610,Tecno,67.0,11th Gen Intel Core i7 1165G7,"Quad Core, 8 Threads",16,LPDDR4,1024,SSD,Intel UHD Graphics,1,52999,intel
+619,Lenovo,62.0,7th Gen AMD Ryzen 5 7530U,"Hexa Core, 12 Threads",16,DDR4,512,SSD,AMD Radeon Graphics,1,66388,amd
+402,Lenovo,70.0,5th Gen AMD Ryzen 5 5600H,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce GTX 1650,1,55990,nvidia
+345,Huawei,65.0,13th Gen Intel Core i5 1340P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR4X,512,SSD,Intel Iris Xe Graphics,1,58999,intel
+19,Lenovo,71.0,11th Gen Intel Core i5 11300H,"Quad Core, 8 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce GTX 1650,1,45990,nvidia
+647,MSI,76.0,12th Gen Intel Core i7 12650H,"10 Cores (6P + 4E), 16 Threads",16,DDR5,512,SSD,6GB NVIDIA GeForce RTX 3050,2,85990,nvidia
+495,Samsung,69.32352941176471,12th Gen Intel Core i5 1235U ,"10 Cores, 12 Threads",8,LPDDR4,512,SSD,Intel Iris Xe Graphics,1,59900,intel
+85,HP,80.0,7th Gen AMD Ryzen 7 7840HS,"Octa Core, 16 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,1,139234,nvidia
+63,Dell,66.0,13th Gen Intel Core i7 1360P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,1024,SSD,Intel Iris Xe Graphics,1,84490,intel
+279,Asus,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Integrated Intel UHD Graphics,1,40990,intel
+292,Acer,63.0,12th Gen Intel Core i5 12500H,"12 Cores (4P + 8E), 16 Threads",8,LPDDR5,512,SSD,Intel Integrated Iris Xe,1,54990,intel
+351,HP,69.32352941176471,Intel Celeron  N4500,"Dual Core, 2 Threads",4,LPDDR4x,128,Hard-Disk,Intel Integrated UHD Graphics,1,15990,intel
+453,Dell,66.0,5th Gen AMD Ryzen 7  5825U,"Octa Core, 16 Threads",8,DDR4,512,SSD,AMD Radeon Radeon Graphics,1,54790,amd
+13,Primebook,69.32352941176471,MediaTek MTK8788,Octa Core,4,LPDDR4,64,Hard-Disk,ARM Mali G72,1,10990,
+186,Acer,69.32352941176471,Intel Core i3 N305,"Octa Core, 8 Threads",8,LPDDR5,256,SSD,Intel Integrated UHD,1,29990,intel
+522,Lenovo,69.0,5th Gen AMD Ryzen 5  5500U,"Hexa Core, 12 Threads",16,DDR4,512,SSD,AMD Radeon Graphics,1,62990,amd
+558,Lenovo,85.0,13th Gen Intel Core i9 13900HX,"24 Cores (8P + 16E), 32 Threads",32,DDR5,1024,SSD,12GB NVIDIA Geforce RTX 4080,1,297990,nvidia
+230,Lenovo,60.0,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,36490,intel
+812,MSI,66.0,11th Gen Intel Core i5 11260H,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce RTX 2050,2,47990,nvidia
+634,HP,62.0,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel Integrated,1,42900,intel
+705,Infinix,62.0,11th Gen Intel Core i7 1195G7,"Quad Core, 8 Threads",16,LPDDR4X,1024,SSD,Intel Integrated Iris Xe,1,52990,intel
+817,HP,63.0,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,AMD Radeon Graphics,1,54999,amd
+530,Asus,66.0,7th Gen AMD Ryzen 7  7730U,"Octa Core, 16 Threads",16,DDR4,512,SSD,Integrated AMD Radeon Graphics,1,76500,amd
+552,Lenovo,63.0,13th Gen Intel Core i7 13700H,"14 Cores (6P + 8E), 20 Threads",16,LPDDR5,1024,SSD,6GB NVIDIA GeForce RTX 3050,3,108990,nvidia
+180,HP,69.32352941176471,7th Gen AMD Ryzen 3 7320U,"Quad Core, 8 Threads",8,DDR4,512,SSD,AMD Radeon AMD,1,32790,amd
+606,Asus,69.32352941176471,Intel Celeron N4020,"Dual Core, 2 Threads",8,DDR4,512,SSD,Intel Integrated UHD 600,1,28099,intel
+433,Xiaomi,68.0,12th Gen Intel Core i5 12450H ,"Octa Core, 12 Threads",16,LPDDR5,512,SSD,Intel UHD Graphics,1,72422,intel
+167,HP,69.32352941176471,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,512,SSD,Intel Integrated Integrated,1,62990,intel
+255,Lenovo,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,256,SSD,Intel UHD Graphics,1,31990,intel
+857,HP,79.0,13th Gen Intel 7 13700HX ,"16 Cores (8P + 8E), 24 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,1,171499,nvidia
+822,Dell,82.0,13th Gen Intel Core i7 1360P,"12 Cores (4P + 8E), 16 Threads",32,LPDDR5,1024,SSD,Intel Iris Xe Graphics,1,201990,intel
+76,HP,76.0,7th Gen AMD Ryzen 7 7840HS,"Octa Core, 16 Threads",16,DDR5,1024,SSD,6GB NVIDIA GeForce RTX 4050,1,109990,nvidia
+116,HP,66.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce RTX 2050,1,62990,nvidia
+728,Acer,60.0,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR5,512,SSD,4GB NVIDIA GeForce RTX2050,1,54990,nvidia
+603,Lenovo,83.0,7th Gen AMD Ryzen 7 7840HS,"Octa Core, 16 Threads",16,DDR5,512,SSD,8GB NVIDIA GeForce RTX 4060,1,137590,nvidia
+107,Lenovo,67.0,6th Gen AMD Ryzen 7 6800H,"Octa Core, 16 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,74990,nvidia
+117,HP,71.0,7th Gen Amd Ryzen 5 7535HS,"Hexa Core, 12 Threads",16,DDR5,512,SSD,4GB NVIDIA GeForce RTX 2050,1,69501,nvidia
+882,Dell,76.0,13th Gen Intel Core i7 13650HX,14 Cores (6P + 8E),16,DDR5,512,SSD,8GB NVIDIA GeForce RTX 4060,1,129199,nvidia
+94,HP,77.0,6th Gen AMD Ryzen 7  6800H,"Octa Core, 16 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 3070 Ti ,1,126742,nvidia
+490,Asus,62.0,10th Gen Intel Core i5 10300H,"Quad Core, 8 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce GTX 1650,1,52990,nvidia
+91,HP,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,42990,intel
+343,Asus,71.0,13th Gen Intel Core i9 13900H,"14 Cores (6P + 8E), 20 Threads",16,LPDDR5,1024,SSD,Intel Integrated Iris Xe,1,109990,intel
+515,Dell,67.0,8th Gen Intel Core i7 8550U,"Quad Core, 8 Threads",8,DDR4,256,SSD,4GB Geforce MX130,1,87990,
+867,HP,63.0,5th Gen AMD Ryzen 7 5800U,"Octa Core, 16 Threads",8,DDR4,512,SSD,AMD Radeon,1,46490,amd
+832,LG,72.0,13th Gen Intel Core i5 1340P,"12 Cores (4P + 8E), 16 Threads",8,LPDDR5,256,SSD,Intel Iris Xe Graphics ,1,205000,intel
+549,HP,88.0,13th Gen Intel Core i9 13900HX,"24 Cores (8P + 16E), 32 Threads",32,DDR5,2048,SSD,8GB NVIDIA GeForce RTX 4070,1,298999,nvidia
+554,Asus,66.0,11th Gen Intel Core i5 11400H,"Hexa Core, 12 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 2050,1,62608,nvidia
+97,Dell,62.0,12th Gen Intel Core i5 1240P,"12 Cores (4P + 8E), 16 Threads",16,DDR5,512,SSD,Intel Integrated UHD,1,74390,intel
+12,Asus,76.0,12th Gen Intel Core i5 12500H,"12 Cores (4P + 8E), 16 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,72990,nvidia
+633,Asus,69.32352941176471,Intel Celeron N4500,"Dual Core, 2 Threads",4,LPDDR4X,128,SSD,Intel Integrated UHD,1,23990,intel
+45,Lenovo,84.0,13th Gen Intel Core i9 13980HX,"24 Cores (8P + 16E), 32 Threads",32,DDR5,1024,SSD,16GB NVIDIA GeForce RTX 4090,1,399999,nvidia
+44,Asus,70.0,13th Gen Intel Core i5 13450HX,"10 Cores (6P + 4E), 16 Threads",16,DDR5,512,SSD,6GB NVIDIA GeForce RTX 3050,1,89990,nvidia
+336,MSI,69.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",16,DDR5,512,SSD,4GB Nvidia GeForce RTX 2050,2,80500,nvidia
+171,Realme,62.0,11th Gen Intel Core i5 11320H,"Quad Core, 8 Threads",8,LPDDR4X,512,SSD,Intel Iris Xe Graphics,1,47999,intel
+783,Dell,69.32352941176471,13th Gen Intel Core i7 1355U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,83990,intel
+543,HP,88.0,13th Gen Intel Core i9 13900HX,"24 Cores (8P + 16E), 32 Threads",32,DDR5,1024,SSD,16GB NVIDIA GeForce RTX 4090 ,1,362999,nvidia
+682,HP,72.0,13th Gen Intel Core i7 13700H,"14 Cores (6P + 8E), 20 Threads",16,DDR4,512,SSD,6GB NVIDIA GeForce RTX 4050,1,109990,nvidia
+491,Acer,69.32352941176471,12th Gen Intel Core i5 1240P,"12 Cores (4P + 8E), 16 Threads",8,LPDDR4X,512,SSD,Intel Integrated Iris Xe,1,59990,intel
+182,Dell,68.0,5th Gen AMD Ryzen 5 5625U,"Hexa Core, 12 Threads",16,DDR4,512,SSD,AMD Radeon Graphics,1,49990,amd
+720,Asus,70.0,5th Gen AMD Ryzen 5  5600H,"Hexa Core, 12 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,67990,nvidia
+599,Lenovo,83.0,7th Gen AMD Ryzen 7 7840HS,"Octa Core, 16 Threads",16,DDR5,512,SSD,8GB NVIDIA GeForce RTX 4060,1,127990,nvidia
+181,Asus,69.32352941176471,7th Gen AMD Ryzen 9  7945HX ,"16 Cores, 32 Threads",32,DDR5,2048,SSD,16GB NVIDIA GeForce RTX 4090,1,429990,nvidia
+614,Lenovo,64.0,11th Gen Intel Core i5 1135G7,"Quad Core, 8 Threads",16,DDR4,1024,SSD,Intel Iris Xe Graphics,1,88999,intel
+851,Lenovo,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,256,SSD,Intel Integrated UHD,1,32490,intel
+621,Asus,64.0,5th Gen AMD Ryzen 7 5800HS,"Octa Core, 16 Threads",16,DDR4,1024,SSD,4GB NVIDIA GeForce RTX 3050,1,74990,nvidia
+264,HP,69.32352941176471,5th Gen AMD Ryzen 5  5500U,"Hexa Core, 12 Threads",8,DDR4,256,SSD,AMD Radeon ,1,33999,amd
+429,MSI,78.0,12th Gen Intel Core i7 12700H,"14 Cores (6P + 8E), 20 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050 Ti,2,85990,nvidia
+342,Asus,62.0,13th Gen Intel Core i5 13500H,"12 Cores (4P + 8E), 16 Threads",16,DDR4,512,SSD,Integrated Intel iris Xe Graphics,1,64990,intel
+557,Lenovo,69.32352941176471,13th Gen Intel Core i5 13420H,"Octa Core (4P + 4E), 12 Threads",16,LPDDR5,512,SSD,Integrated Intel Iris Xe Graphics,2,71990,intel
+16,MSI,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel Integrated UHD,1,33990,intel
+3,Lenovo,66.0,12th Gen Intel Core i5 1240P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,512,SSD,Intel Integrated Iris Xe,1,59729,intel
+403,Tecno,66.0,11th Gen Intel Core i5 1155G7,"Quad Core, 8 Threads",16,LPDDR4,512,SSD,Intel UHD Graphics,1,43999,intel
+263,HP,69.32352941176471,3rd Gen AMD Ryzen 3  3250U,"Dual Core, 4 Threads",8,DDR4,512,SSD,AMD Radeon Graphics,1,24999,amd
+443,HP,61.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel Iris Xe,1,54990,intel
+465,Acer,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",4,DDR4,256,SSD,Intel Integrated UHD,1,29000,intel
+596,Ultimus,69.32352941176471,10th Gen Intel Core i3 1005G1,"Dual Core, 4 Threads",8,DDR4,256,SSD,Intel Integrated Iris,1,21990,intel
+229,Lenovo,83.0,7th Gen AMD Ryzen 7 7840HS,"Octa Core, 16 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,1,131990,nvidia
+497,Lenovo,69.32352941176471,Intel Celeron  N4020 ,"Dual Core, 2 Threads",4,DDR4,256,SSD,Intel Integrated UHD,1,19990,intel
+891,Asus,73.0,13th Gen Intel Core i7 13700H,"14 Cores (6P + 8E), 20 Threads",16,DDR4,512,SSD,6GB NVIDIA GeForce RTX 4050,1,129990,nvidia
+615,Lenovo,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,35990,intel
+331,HP,67.0,5th Gen AMD Ryzen 5  5600H ,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce GTX 1650,1,55990,nvidia
+782,Asus,71.0,11th Gen Intel Core i5 11400H ,"Hexa Core, 12 Threads",8,DDR4,1024,SSD,4GB NVIDIA GeForce RTX 2050,1,58990,nvidia
+10,Lenovo,69.32352941176471,12th Gen Intel Core i7 1255U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,512,SSD,Intel Integrated UHD,1,49990,intel
+256,Acer,69.32352941176471,13th Gen Intel Core i3 1305U,"5 Cores (1P + 4E), 6 Threads",8,DDR5,512,SSD,Intel UHD Graphics,1,41990,intel
+24,Asus,71.0,5th Gen AMD Ryzen 7  5800H,"Octa Core, 16 Threads",16,DDR4,512,SSD,AMD Radeon Vega 7,1,55990,amd
+363,Samsung,73.0,13th Gen Intel Core i7 1360P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,1024,SSD,Intel Iris Xe Graphics,1,165990,intel
+228,MSI,72.0,12th Gen Intel Core i7 12650H,"10 Cores (6P + 4E), 16 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4070,2,136990,nvidia
+607,HP,67.0,12th Gen Intel Core i7 1250U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR5,1024,SSD,Intel Iris Xe Graphics,1,415000,intel
+770,HP,69.32352941176471,7th Gen AMD Ryzen 3 7320U,"Quad Core, 8 Threads",8,LPDDR5,512,SSD,AMD Radeon AMD,1,34990,amd
+890,Asus,89.0,7th Gen AMD Ryzen 9 7940HS,"Octa Core, 16 Threads",32,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,1,189990,nvidia
+534,Asus,71.0,12th Gen Intel Core i5 12450H ,"Octa Core (4P + 4E), 12 Threads",16,DDR4,512,SSD,6GB NVIDIA Geforce RTX 4050,1,89990,nvidia
+347,Lenovo,69.32352941176471,3rd Gen AMD Athlon Silver 3050U,"Dual Core, 2 Threads",8,DDR4,256,SSD,AMD Radeon Graphics,1,23990,amd
+748,HP,69.32352941176471,3rd Gen AMD Ryzen 3  3250U,"Dual Core, 4 Threads",8,DDR4,512,SSD,AMD Radeon Graphics,1,26999,amd
+604,Lenovo,69.0,7th Gen AMD Ryzen 7 7730U,"Octa Core, 16 Threads",16,DDR4,512,SSD,AMD Radeon AMD,1,53980,amd
+208,Asus,62.0,12th Gen Intel Core i5 12500H,"12 Cores (4P + 8E), 16 Threads",16,DDR4,512,SSD,Intel Iris Xe Graphics,1,72490,intel
+244,Acer,65.0,11th Gen Intel Core i7 1165G7,"Quad Core, 8 Threads",16,DDR4,1024,SSD,Intel Integrated Iris Xe,1,56990,intel
+96,Samsung,69.32352941176471,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,LPDDR4,512,SSD,Intel Integrated UHD,1,49990,intel
+478,HP,61.0,3rd Gen AMD Ryzen 3  3250U,"Dual Core, 4 Threads",8,DDR4,1024,Hard-Disk,AMD Radeon Vega 6,1,37290,amd
+475,Xiaomi,67.0,5th Gen AMD Ryzen 5  5600H ,"Hexa Core, 12 Threads",16,DDR4,512,SSD,AMD Radeon Graphics,1,53990,amd
+565,MSI,70.0,7th Gen AMD Ryzen 7 7735HS,"Octa Core, 16 Threads",16,DDR5,512,SSD,4GB AMD Radeon RX6550M,1,79990,amd
+291,Walker,69.32352941176471,Intel Celeron  N4020,"Dual Core, 2 Threads",4,DDR4,128,SSD,Intel Integrated UHD Graphics,1,16990,intel
+188,Samsung,69.32352941176471,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",8,LPDDR4x,512,SSD,Intel Iris Xe Graphics,1,69990,intel
+724,Lenovo,69.0,7th Gen AMD Ryzen 5 7530U,"Hexa Core, 12 Threads",16,LPDDR4X,512,SSD,AMD Radeon AMD,1,64990,amd
+473,Dell,65.0,11th Gen Intel Core i5 1135G7,"Quad Core, 8 Threads",8,DDR4,1024,Hard-Disk,2GB NVIDIA GeForce MX350,1,57990,nvidia
+156,Asus,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel Integrated Intel UHD,1,33990,intel
+77,Zebronics,69.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,512,SSD,Intel Integrated,1,42990,intel
+840,Lenovo,69.32352941176471,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Integrated Intel UHD Graphics,1,45990,intel
+730,Dell,62.0,10th Gen Intel Core i5 10310U,"Quad Core, 8 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,69990,intel
+284,Acer,65.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,65999,nvidia
+70,MSI,76.0,11th Gen Intel Core i7 11800H,"Octa Core, 16 Threads",16,DDR4,1024,Hard-Disk,4GB NVIDIA GeForce RTX 3050,1,65990,nvidia
+570,MSI,65.0,7th Gen AMD Ryzen 5 7535HS,"Hexa Core, 12 Threads",8,DDR5,512,SSD,4GB AMD Radeon RX6550M,1,59990,amd
+192,Asus,66.0,5th Gen AMD Ryzen 5 5600H,"Hexa Core, 12 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,72990,nvidia
+278,HP,71.0,13th Gen Intel Core i5 13500H,"12 Cores (4P + 8E), 16 Threads",16,DDR4,512,SSD,6GB NVIDIA GeForce RTX 4050,1,99999,nvidia
+668,Lenovo,75.0,13th Gen Intel Core i7 1360P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,107990,intel
+561,Lenovo,66.0,6th Gen AMD Ryzen 7 6800HS ,"Octa Core, 16 Threads",16,LPDDR5,512,SSD,4GB NVIDIA GeForce RTX 3050,3,88990,nvidia
+243,HP,67.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,1024,SSD,Intel Integrated Iris Xe,1,69990,intel
+90,Dell,71.0,13th Gen Intel Core i5 13450HX,"10 Cores (6P + 4E), 16 Threads",16,DDR5,512,SSD,6GB NVIDIA GeForce RTX 3050,1,92990,nvidia
+761,Asus,60.0,13th Gen ‎Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,512,SSD,Integrated Intel Iris Xe Graphics,1,65990,intel
+120,Lenovo,69.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",16,DDR5,512,SSD,4GB NVIDIA GeForce RTX 2050,1,64990,nvidia
+128,Infinix,69.32352941176471,11th Gen Intel Core i3  1115G4,"Dual Core, 4 Threads",8,LPDDR4X,512,SSD,Intel Integrated UHD Graphics,1,28990,intel
+736,HP,89.0,12th Gen Intel Core i9 12900H,"14 Cores (6P + 8E), 20 Threads",32,DDR5,1024,SSD,6GB NVIDIA GeForce RTX 3060,1,240707,nvidia
+296,Dell,69.32352941176471,13th Gen Intel Core i3 1315U,"Hexa Core (2P + 4E), 8 Threads",8,LPDDR5,1024,SSD,Intel UHD Graphics,1,61490,intel
+245,Asus,71.0,6th Gen AMD Ryzen 7  6800H,"Octa Core, 16 Threads",16,DDR5,1024,SSD,4GB NVIDIA GeForce RTX RTX 3050,1,89990,nvidia
+0,HP,73.0,5th Gen AMD Ryzen 5 5600H,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB AMD Radeon RX 6500M,1,49900,amd
+883,Dell,73.0,13th Gen Intel Core i7 13650HX,14 Cores (6P + 8E),16,DDR5,512,SSD,6GB NVIDIA GeForce RTX 4050,1,119990,nvidia
+459,HP,69.32352941176471,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel Iris Xe,1,54999,intel
+780,Acer,69.32352941176471,3rd Gen AMD Ryzen 5 3500U,"Quad Core, 8 Threads",8,DDR4,256,SSD,AMD Radeon Graphics,1,29990,amd
+404,Acer,69.32352941176471,7th Gen AMD Ryzen 5 7520U,"Quad Core, 8 Threads",8,LPDDR5,512,SSD,AMD Radeon Graphiics,1,37990,amd
+537,Asus,69.32352941176471,Intel   N4500,"Dual Core, 2 Threads",8,DDR4,256,SSD,Intel Integrated UHD,1,23990,intel
+129,HP,65.0,12th Gen Intel Core i7 1255U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,512,SSD,Intel Iris Xe,1,69490,intel
+285,Acer,69.32352941176471,5th Gen AMD Ryzen 5 5500U,"Hexa Core, 12 Threads",8,DDR4,512,SSD,AMD Graphics,1,35990,amd
+696,Lenovo,73.0,7th Gen AMD Ryzen 7 7840HS,"Octa Core, 16 Threads",16,DDR5,512,SSD,6GB NVIDIA GeForce RTX 4050,1,97990,nvidia
+119,HP,69.0,7th Gen Amd Ryzen 5 7535HS,"Hexa Core, 12 Threads",8,DDR5,512,SSD,4GB NVIDIA GeForce RTX 2050,1,54990,nvidia
+235,HP,62.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel Integrated UHD,1,51999,intel
+873,Asus,63.0,7th Gen AMD Ryzen 5 7530U,"Hexa Core, 12 Threads",8,DDR4,512,SSD,AMD Radeon AMD,1,47990,amd
+719,Lenovo,69.0,7th Gen AMD Ryzen 5 7530U,"Hexa Core, 12 Threads",16,DDR4,512,SSD,AMD Radeon,3,73990,amd
+638,Asus,72.0,12th Gen Intel Core i7 12650H,"10 Cores (6P + 4E), 16 Threads",16,DDR4,512,SSD,6GB NVIDIA Geforce RTX 4050,1,104222,nvidia
+594,Lenovo,71.0,7th Gen AMD Ryzen 7 7730U,"Octa Core, 16 Threads",16,LPDDR4X,1024,SSD,AMD Radeon Graphics,1,85990,amd
+281,Asus,69.32352941176471,11th Gen intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,37990,intel
+325,Asus,64.0,11th Gen Intel Core i5 11400H,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce RTX 2050,1,53990,nvidia
+612,Asus,67.0,7th Gen AMD Ryzen 7  7730U,"Octa Core, 16 Threads",16,DDR4,1024,SSD,Integrated AMD Radeon Graphics,1,65990,amd
+147,Asus,69.0,12th Gen Intel Core i5 12500H,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,84990,intel
+676,MSI,65.0,11th Gen Intel Core i5 11260H,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce GTX 1650,2,45990,nvidia
+564,Lenovo,62.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel Iris Xe Graphics,1,48990,intel
+813,Asus,69.32352941176471,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Integrated Intel Iris Xe Graphics,1,47890,intel
+703,Asus,69.32352941176471,intel Celeron  N4020,"Dual Core, 2 Threads",4,DDR4,256,SSD,Integrated Intel UHD Graphics,1,21990,intel
+378,Dell,60.0,5th Gen AMD Ryzen 3  5425U,"Quad Core, 8 Threads",8,DDR4,256,SSD,AMD Radeon AMD,1,31790,amd
+275,HP,80.0,7th Gen AMD Ryzen 7 7840HS,"Octa Core, 16 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,1,125990,nvidia
+629,HP,69.32352941176471,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel Integrated,1,64800,intel
+314,Dell,69.32352941176471,13th Gen Intel Core i7 1355U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,98990,intel
+432,Asus,69.32352941176471,5th Gen AMD Ryzen 5  5600H,"Hexa Core, 12 Threads",16,DDR4,512,SSD,AMD Radeon Graphics,1,55800,amd
+317,HP,66.0,5th Gen AMD Ryzen 5 5600H,"Hexa Core, 12 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,61990,nvidia
+361,Infinix,69.32352941176471,10th Gen Intel Core i3 1005G1,"Dual Core, 4 Threads",8,LPDDR4X,512,SSD,Intel Integrated UHD,1,25990,intel
+48,HP,71.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,70590,nvidia
+356,Asus,68.0,5th Gen AMD Ryzen 5  5600H,"Hexa Core, 12 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,74990,nvidia
+380,MSI,77.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",16,DDR4,1024,Hard-Disk,8GB NVIDIA GeForce RTX 4060,1,86990,nvidia
+846,Dell,72.0,13th Gen Intel Core i7 13620H,"10 Cores (6P + 4E), 16 Threads",16,LPDDR5,1024,SSD,6GB NVIDIA GEFORCE RTX 4050,1,208990,nvidia
+268,HP,69.32352941176471,3rd Gen AMD Ryzen 3  3250U,"Dual Core, 4 Threads",8,DDR4,512,SSD,AMD Radeon Graphics,1,31890,amd
+199,Acer,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel Graphics ,1,33207,intel
+892,Asus,84.0,7th Gen AMD Ryzen 9 7940HS,"Octa Core, 16 Threads",16,DDR4,1024,SSD,6GB NVIDIA GeForce RTX 4050,1,131990,nvidia
+749,HP,73.0,13th Gen Intel Core i5 13420H,"Octa Core (4P + 4E), 12 Threads",16,DDR5,512,SSD,6GB NVIDIA GeForce RTX 4050,1,103099,nvidia
+110,Asus,69.32352941176471,Intel Celeron  N4020,"Dual Core, 2 Threads",4,LPDDR4,32,Hard-Disk,Intel UHD Graphics 600,1,10990,intel
+61,Lenovo,80.0,13th Gen Intel Core i9 13900H,"14 Cores (6P + 8E), 20 Threads",32,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,1,148990,nvidia
+722,Lenovo,72.0,5th Gen AMD Ryzen 7 5700U,"Octa Core, 16 Threads",16,DDR4,512,SSD,AMD Radeon,1,64990,amd
+568,Acer,69.32352941176471,Intel Celeron Dual Core N4500,"Dual Core, 2 Threads",4,LPDDR4X,64,Hard-Disk,Intel Integrated UHD,1,13990,intel
+103,HP,64.0,5th Gen AMD Ryzen 5  5500U,"Hexa Core, 12 Threads",8,DDR4,512,SSD,AMD Radeon AMD,1,41950,amd
+452,Acer,69.32352941176471,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel Iris Xe Graphics ,1,39990,intel
+613,HP,67.0,7th Gen AMD Ryzen 5 7535HS,"Hexa Core, 12 Threads",8,DDR5,512,SSD,4GB NVIDIA GeForce RTX 2050,1,56990,nvidia
+803,HP,62.0,11th Gen Intel Core i5 1155G7,"Quad Core, 8 Threads",8,DDR4,512,SSD,Intel Integrated Iris Xe,1,58990,intel
+646,MSI,71.0,11th Gen Intel Core i5 11400H,"Hexa Core, 12 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,2,62990,nvidia
+173,HP,60.0,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,49990,intel
+183,MSI,62.0,7th Gen AMD Ryzen 5 7530U,"Hexa Core, 12 Threads",16,DDR4,512,SSD,AMD Radeon AMD,1,43990,amd
+311,Lenovo,69.32352941176471,7th Gen AMD Ryzen 3 7320U,"Quad Core, 8 Threads",8,LPDDR5,512,SSD,AMD Radeon Graphics,1,27990,amd
+511,Dell,69.32352941176471,10th Gen Intel Core i5 10210U ,"Quad Core, 8 Threads",8,DDR4,512,SSD,Intel HD,1,67800,intel
+59,Asus,76.0,12th Gen Intel Core i7 12700H ,"14 Cores, 20 Threads",16,DDR5,1024,SSD,4GB NVIDIA GeForce RTX 3050,1,85990,nvidia
+861,Acer,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel Iris Xe Graphics ,1,34990,intel
+152,Dell,63.0,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR5,1024,SSD,Intel Iris Xe Graphics,1,73990,intel
+127,Lenovo,66.0,11th Gen Intel Core i7 1165G7,"Quad Core, 8 Threads",16,DDR4,512,SSD,Integrated Intel Iris Xe Graphics,1,52101,intel
+708,Lenovo,67.0,7th Gen AMD Ryzen 5 7530U,"Hexa Core, 12 Threads",16,LPDDR4X,512,SSD,AMD Radeon Graphics,1,76888,amd
+777,HP,70.0,13th Gen Intel Core i7 1355U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR5,1024,SSD,Intel Iris X Graphics,1,115990,intel
+189,Samsung,74.0,13th Gen Intel Core i7 1360P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR4x,1024,SSD,Intel Iris Xe Graphics,1,138990,intel
+601,HP,71.0,13th Gen Intel Core i5 13500H,"12 Cores (4P + 8E), 16 Threads",16,DDR4,512,SSD,6GB NVIDIA GeForce RTX 4050,1,103060,nvidia
+52,Honor,66.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",16,DDR4,512,SSD,Intel UHD Graphics,1,52990,intel
+348,HP,69.32352941176471,7th Gen AMD Ryzen 5 7520U,"Quad Core, 8 Threads",8,LPDDR5,512,SSD,AMD Radeon AMD,1,42999,amd
+455,HP,61.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,512,SSD,Intel Iris Xe Graphics,1,67990,intel
+881,Acer,69.32352941176471,7th Gen AMD Ryzen 7040 Series 040,"Octa Core, 16 Threads",16,LPDDR5,1024,SSD,AMD Radeon AMD,1,107399,amd
+542,Lenovo,63.0,5th Gen AMD Ryzen 5 5500H,"Quad Core, 8 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce RTX 2050,1,52990,nvidia
+328,HP,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel Integrated UHD,1,37990,intel
+360,Samsung,69.32352941176471,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR4x,512,SSD,Intel Iris Xe Graphics,1,74990,intel
+827,Lenovo,75.0,12th Gen Intel Core i7 1255U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,512,SSD,Intel Iris Xe Graphics,1,133000,intel
+145,HP,76.0,7th Gen AMD Ryzen 7 7840HS,"Octa Core, 16 Threads",16,DDR5,512,SSD,6GB NVIDIA GeForce RTX 3050,1,85999,nvidia
+481,HP,69.32352941176471,8th Gen Intel Core i5 8265U,"Quad Core, 8 Threads",8,DDR4,512,SSD,Integrated UHD Graphics 620,3,90464,
+379,Lenovo,67.0,5th Gen AMD Ryzen 7  5800H,"Octa Core, 16 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,60990,nvidia
+588,MSI,83.0,13th Gen Intel Core i7 13700H,"14 Cores (6P + 8E), 20 Threads",32,DDR5,1024,SSD,8GB NVIDIA GeForce RTX A2000 Ada,2,259990,nvidia
+144,Asus,70.0,6th Gen AMD Ryzen 7 6800H,"Octa Core, 16 Threads",16,LPDDR5,512,SSD,4GB NVIDIA GeForce RTX 3050,1,71189,nvidia
+408,Infinix,60.0,12th Gen Intel Core i5 12500H,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,512,SSD,Intel Integrated Iris Xe,1,56990,intel
+507,Xiaomi,65.0,11th Gen Intel Core i5 11300H ,"Quad Core, 8 Threads",16,LPDDR4x,512,SSD,Intel Iris Xe Graphics,1,79990,intel
+270,Wings,69.32352941176471,11th Gen Intel Core i7 1165G7,"Quad Core, 8 Threads",16,LPDDR4,512,SSD,Intel Graphics,1,49990,intel
+327,Asus,69.32352941176471,11th Gen intel Core i3 1115G4,"Dual Core, 4 Threads",16,DDR4,512,SSD,Intel UHD Graphics,1,35990,intel
+20,Asus,65.0,5th Gen AMD Ryzen 5 5600H,"Hexa Core, 12 Threads",8,DDR4,512,SSD,AMD Radeon Vega 7,1,49900,amd
+729,LG,67.0,13th Gen Intel Core i5 1340P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,98999,intel
+712,Acer,72.0,12th Gen Intel Core i7 12700H,"14 Cores (6P + 8E), 20 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,96256,nvidia
+416,Acer,65.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,512,SSD,Intel Iris Xe Graphic,1,48990,intel
+563,Lenovo,65.0,13th Gen Intel Core i7 1355U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR4X,512,SSD,Intel Integrated Iris Xe,1,87990,intel
+40,HP,60.0,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,36490,intel
+179,Asus,65.0,13th Gen Intel Core i5 13500H,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,512,SSD,Intel Integrated Iris Xe,1,86490,intel
+252,Chuwi,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",12,LPDDR4,512,SSD,Intel Integrated Intel UHD Graphics,1,37990,intel
+808,MSI,78.0,7th Gen AMD Ryzen 7 7735HS,"Octa Core, 16 Threads",16,DDR5,1024,SSD,8GB Nvidia GeForce RTX 4060,1,104990,nvidia
+774,Lenovo,67.0,5th Gen AMD Ryzen 5  5600H,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce GTX 1650,1,49990,nvidia
+680,MSI,76.0,13th Gen Intel Core i7 13700H,"14 Cores (6P + 8E), 20 Threads",8,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,2,125990,nvidia
+768,HP,60.0,7th Gen AMD Ryzen 5 7520U,"Quad Core, 8 Threads",16,LPDDR5,512,SSD,AMD Radeon AMD,1,51990,amd
+157,Dell,70.0,13th Gen Intel Core i5 1340P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,75990,intel
+294,Lenovo,69.32352941176471,7th Gen AMD Ryzen 3 7330U,"Quad Core, 8 Threads",8,DDR4,512,SSD,AMD Radeon AMD,1,34499,amd
+546,Acer,69.32352941176471,Intel Celeron N4500,"Dual Core, 2 Threads",8,DDR4,256,SSD,Intel Integrated UHD,1,18990,intel
+18,HP,65.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,68990,nvidia
+130,Acer,69.32352941176471,13th Gen Intel Core i3 1315U,"Hexa Core (2P + 4E), 8 Threads",8,LPDDR5,512,SSD,Intel UHD Graphics,1,39965,intel
+329,HP,69.32352941176471,7th Gen AMD Ryzen 5 7520U,"Quad Core, 8 Threads",16,LPDDR5,512,SSD,AMD Radeon AMD,1,46490,amd
+262,Asus,64.0,5th Gen AMD Ryzen 7 5800HS,"Octa Core, 16 Threads",16,DDR4,1024,SSD,4GB NVIDIA GeForce RTX 3050,1,73990,nvidia
+598,Lenovo,79.0,7th Gen AMD Ryzen 7 7840HS,"Octa Core, 16 Threads",16,DDR5,512,SSD,6GB NVIDIA GeForce RTX 4050,1,112990,nvidia
+859,Lenovo,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel Integrated UHD,2,35998,intel
+194,Dell,60.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel Iris Xe Graphics,1,108000,intel
+118,Lenovo,69.32352941176471,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",16,LPDDR5,512,SSD,Intel UHD Graphics,1,59990,intel
+559,Lenovo,78.0,13th Gen Intel Core i7 13620H,"10 Cores (6P + 4E), 16 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,1,138490,nvidia
+184,MSI,69.32352941176471,11th Gen Intel Core i5 1155G7,"Quad Core, 8 Threads",8,DDR4,512,SSD,Intel Integrated Iris Xe,1,36990,intel
+308,MSI,70.0,11th Gen Intel Core i5 11260H,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050 ,2,51990,nvidia
+685,Gigabyte,83.0,12th Gen Intel Core i5 12500H,"12 Cores (4P + 8E), 16 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4070,2,149990,nvidia
+644,Asus,65.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,66990,nvidia
+713,MSI,63.0,12th Gen Intel Core i5 1240P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,512,SSD,Intel Integrated Iris Xe,1,77990,intel
+622,HP,69.32352941176471,3rd Gen AMD Ryzen 3  3250U,"Dual Core, 4 Threads",8,DDR4,512,SSD,AMD Radeon Graphics,1,26990,amd
+611,Tecno,63.0,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,LPDDR4,512,SSD,Intel UHD Graphics,1,34999,intel
+533,Asus,69.0,13th Gen Intel Core i5 13500H,"12 Cores (4P + 8E), 16 Threads",16,DDR4,512,SSD,6GB NVIDIA Geforce RTX 4050,1,103221,nvidia
+877,MSI,75.0,12th Gen Intel Core i7 12650H,"10 Cores (6P + 4E), 16 Threads",8,DDR5,512,SSD,6GB NVIDIA GeForce RTX 3050,2,79990,nvidia
+47,Dell,69.32352941176471,5th Gen AMD Ryzen 3 5300U,"Quad Core, 8 Threads",8,DDR4,512,SSD,AMD Radeon Radeon Graphics,1,31490,amd
+811,MSI,71.0,11th Gen Intel Core i7 11800H,"Octa Core, 16 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 2050,2,59990,nvidia
+161,HP,66.0,13th Gen Intel Core i5 1340p,"12 Cores (4P + 8E), 16 Threads",16,DDR4,512,SSD,Intel Integrated Intel Iris Xe Graphics,1,75533,intel
+671,Dell,69.32352941176471,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",8,LPDDR5,1024,SSD,Intel Iris Xe Graphics,1,76990,intel
+175,Acer,73.0,7th Gen AMD Ryzen 5 7535HS,"Hexa Core, 12 Threads",16,DDR5,512,SSD,4GB NVIDIA GeForce RTX 3050,1,68990,nvidia
+17,Infinix,71.0,13th Gen Intel Core i9 13900H,"14 Cores (6P + 8E), 20 Threads",32,LPDDR5X,1024,SSD,Intel Integrated Iris Xe,1,79990,intel
+527,MSI,64.0,11th Gen Intel Core i7 1185G7,"Quad Core, 8 Threads",16,DDR4,1024,SSD,Intel Iris Xe,2,69990,intel
+50,Lenovo,69.32352941176471,Intel Celeron  N4020,"Dual Core, 2 Threads",8,DDR4,256,SSD,Intel Integrated Intel UHD Graphics,1,23990,intel
+865,HP,67.0,5th Gen AMD Ryzen 7 5800H,"Octa Core, 16 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,74990,nvidia
+753,Lenovo,69.0,11th Gen Intel Core i7 1165G7 ,"Quad Core, 8 Threads",16,DDR4,512,SSD,2GB NVIDIA GeForce MX450,1,130800,nvidia
+531,Lenovo,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,256,SSD,Intel UHD Graphics ,1,33990,intel
+689,HP,72.0,13th Gen Intel Core i5 13420H,"Octa Core (4P + 4E), 12 Threads",16,DDR5,512,SSD,6GB NVIDIA GeForce RTX 4050,1,102090,nvidia
+492,Dell,69.32352941176471,11th Gen Intel Core i5 1135G7,"Quad Core, 8 Threads",8,DDR4,512,SSD,Intel Integrated UHD Graphics,1,52990,intel
+290,Acer,60.0,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR5,512,SSD,4GB NVIDIA GeForce RTX2050,1,56990,nvidia
+597,HP,67.0,5th Gen AMD Ryzen 5  5600H ,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB AMD Radeon RX 6500M,1,49990,amd
+232,HP,60.0,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel Integrated,1,36999,intel
+28,Acer,71.0,12th Gen Intel Core i5 1240P,"12 Cores (4P + 8E), 16 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 2050,1,54999,nvidia
+704,HP,77.0,13th Gen Intel Core i7 13700HX,"16 Cores (8P + 8E), 24 Threads",16,DDR5,512,SSD,8GB NVIDIA GeForce RTX 4060,1,151990,nvidia
+446,Dell,67.0,5th Gen AMD Ryzen 5 5625U,"Hexa Core, 12 Threads",8,DDR4,512,SSD,AMD Radeon Graphics,1,50090,amd
+847,Asus,66.0,13th Gen Intel Core i5 13500H,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,1024,SSD,Intel Integrated Iris Xe,1,91560,intel
+371,Samsung,78.0,13th Gen Intel Core i9 13900H,"14 Cores (6P + 8E), 20 Threads",32,LPDDR5,512,SSD,NVIDIA GeForce RTX 4070,1,229900,nvidia
+236,Lenovo,69.32352941176471,13th Gen Intel Core i5 13500H,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,512,SSD,Intel Integrated Iris Xe,1,79990,intel
+39,Lenovo,70.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",16,DDR5,512,SSD,6GB NVIDIA GeForce RTX 3050,1,74990,nvidia
+860,Dell,69.32352941176471,13th Gen Intel Core i3 1305U,"5 Cores (1P + 4E), 6 Threads",8,DDR4,512,SSD,Intel Integrated UHD,1,44989,intel
+383,Asus,60.0,7th Gen AMD Ryzen 5 7520U,"Quad Core, 8 Threads",16,LPDDR5,512,SSD,AMD Radeon AMD,1,52558,amd
+480,Huawei,65.0,3rd Gen AMD Ryzen 5 3500U ,"Quad Core, 8 Threads",8,DDR4,256,SSD,2GB NVIDIA GeForce MX250,1,54999,nvidia
+862,Infinix,60.0,11th Gen Intel Core i7 1195G7,"Quad Core, 8 Threads",16,LPDDR4X,512,SSD,Intel Integrated Iris Xe,1,48990,intel
+762,Lenovo,62.0,7th Gen AMD Ryzen 5 7530U,"Hexa Core, 12 Threads",8,DDR4,512,SSD,AMD Radeon Graphics,1,58990,amd
+672,Dell,62.0,13th Gen Intel Core i5 1340P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,1024,SSD,Intel Iris Xe Graphics,1,86990,intel
+198,Acer,69.32352941176471,3rd Gen AMD Ryzen 3  3250U,"Dual Core, 4 Threads",8,DDR4,256,SSD,AMD Radeon Graphics,1,25449,amd
+794,MSI,78.0,12th Gen Intel Core i7 12650H,"10 Cores (6P + 4E), 16 Threads",16,DDR5,512,SSD,8GB NVIDIA GeForce RTX 4060,2,111990,nvidia
+773,Lenovo,66.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Iris Xe Graphics,1,53990,
+519,HP,69.32352941176471,5th Gen AMD Ryzen 7  5700U,"Octa Core, 16 Threads",16,DDR4,512,SSD,AMD Radeon,1,50490,amd
+864,Dell,69.32352941176471,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,71570,intel
+746,LG,69.0,13th Gen Intel Core i7 1360P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,115990,intel
+595,Lenovo,63.0,5th Gen AMD Ryzen 7 5700U,"Octa Core, 16 Threads",16,DDR4,512,SSD,AMD Radeon,1,61990,amd
+863,Dell,69.32352941176471,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",8,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,72990,intel
+166,HP,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,37990,intel
+636,Gigabyte,73.0,12th Gen Intel Core i5 12500H,"12 Cores (4P + 8E), 16 Threads",8,DDR5,512,SSD,8GB NVIDIA GeForce RTX 4060,2,94990,nvidia
+155,Acer,69.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce GTX 1650,1,53990,nvidia
+618,Lenovo,64.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,512,SSD,Intel Iris Xe Graphics,1,89500,intel
+850,Lenovo,69.32352941176471,7th Gen AMD Ryzen 3 7320U,"Quad Core, 8 Threads",8,DDR4,512,SSD,AMD Radeon Graphics,1,31990,amd
+681,HP,71.0,13th Gen Intel Core i5 13500H,"12 Cores (4P + 8E), 16 Threads",16,DDR4,512,SSD,6GB NVIDIA GeForce RTX 4050,1,116463,nvidia
+114,Asus,71.0,13th Gen Intel Core i9 13900H,"14 Cores (6P + 8E), 20 Threads",16,DDR4,512,SSD,Integrated Intel Iris Xe Graphics,1,80739,intel
+233,Lenovo,75.0,13th Gen Intel Core i5 1340P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,1024,SSD,Integrated Intel Iris Xe Graphics,1,92890,intel
+650,Asus,62.0,5th Gen AMD Ryzen 5 5600H,"Hexa Core, 12 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050 GPU,1,67990,nvidia
+106,Asus,69.32352941176471,12th Gen Intel Core i3 1220P,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,40990,intel
+430,MSI,79.0,12th Gen Intel Core i7 12700H,"14 Cores (6P + 8E), 20 Threads",16,DDR4,1024,SSD,4GB NVIDIA GeForce RTX A1000,2,85590,nvidia
+428,Lenovo,75.0,12th Gen Intel Core i7 12700H,"14 Cores (6P + 8E), 20 Threads",16,DDR4,512,SSD,6GB NVIDIA GeForce RTX 3060,1,119990,nvidia
+602,HP,69.32352941176471,7th Gen AMD Ryzen 3 7320U,"Quad Core, 8 Threads",8,LPDDR5,512,SSD,AMD Radeon AMD,1,39600,amd
+122,Lenovo,69.0,5th Gen AMD Ryzen 5  5600H,"Hexa Core, 12 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce GTX 1650,1,50712,nvidia
+55,Zebronics,63.0,11th Gen Intel Core i5 1155G7,"Quad Core, 8 Threads",16,LPDDR4X,512,SSD,Intel Integrated UHD,1,34990,intel
+154,Asus,60.0,5th Gen AMD Ryzen 5 5600HS,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce RTX 2050,1,59990,nvidia
+412,Dell,60.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,512,SSD,Intel UHD Graphics,1,57990,intel
+843,Asus,64.0,5th Gen AMD Ryzen 7 5800H,"Octa Core, 16 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 2050,1,64990,nvidia
+212,Dell,69.32352941176471,10th Gen Intel Core i5 10210U ,"Quad Core, 8 Threads",8,DDR4,512,SSD,Intel HD,1,59999,intel
+756,MSI,67.0,11th Gen Intel Core i5 11260H,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce GTX 1650,2,47990,nvidia
+772,Lenovo,67.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,65990,intel
+9,Samsung,68.0,12th Gen Intel Core i5 1240P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,74990,intel
+727,Acer,69.32352941176471,13th Gen Intel Core i7 1355U,"10 Cores (2P + 8E), 12 Threads",8,LPDDR5,512,SSD,4GB NVIDIA GeForce RTX2050,1,80000,nvidia
+38,Infinix,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,LPDDR4X,512,SSD,Intel Integrated Iris Xe,1,30990,intel
+461,Lenovo,67.0,5th Gen AMD Ryzen 7  5800H,"Octa Core, 16 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,66990,nvidia
+260,HP,69.32352941176471,Intel Celeron N4500,"Dual Core, 2 Threads",8,DDR4,512,SSD,Intel Integrated UHD,1,27890,intel
+310,HP,66.0,7th Gen AMD Ryzen 7 7730U,"Octa Core, 16 Threads",16,DDR4,512,SSD,AMD Radeon Vega 8 Graphics,1,65600,amd
+673,Dell,60.0,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR5,1024,SSD,Intel Iris Xe Graphics,1,86990,intel
+587,Dell,69.32352941176471,5th Gen AMD Ryzen 5 5500U,"Hexa Core, 12 Threads",8,DDR4,512,SSD,AMD Radeon Graphics,1,42990,amd
+642,Lenovo,69.32352941176471,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel Integrated UHD,1,46990,intel
+651,Acer,63.0,5th Gen AMD Ryzen 5 5500U,"Hexa Core, 12 Threads",16,DDR4,512,SSD,AMD Radeon AMD,1,39990,amd
+269,Asus,63.0,5th Gen AMD Ryzen 5  5600H,"Hexa Core, 12 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce GTX 2050,1,62390,nvidia
+626,Dell,69.32352941176471,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,1024,SSD,Intel Integrated Integrated Intel® UHD Graphics,1,63989,intel
+304,Acer,69.32352941176471,7th Gen AMD Ryzen 3 7320U,"Quad Core, 8 Threads",8,DDR5,512,SSD,AMD Radeon AMD,1,30990,amd
+423,Lenovo,74.0,5th Gen AMD Ryzen 7 5700U,"Octa Core, 16 Threads",16,DDR4,512,SSD,AMD Radeon,1,62889,amd
+153,Lenovo,70.0,11th Gen Intel Core i5 11320H,"Quad Core, 8 Threads",16,DDR4,512,SSD,4GB NVIDIA GTX 1650,1,57500,nvidia
+710,Dell,60.0,13th Gen Intel Core i5 1340P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,83090,intel
+793,MSI,73.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",16,DDR5,512,SSD,6GB NVIDIA GeForce RTX 4050,2,91990,nvidia
+566,Lenovo,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,256,SSD,Intel UHD Graphics ,1,33990,intel
+500,Samsung,67.0,12th Gen Intel Core i7 1260P ,"Octa Core, 16 Threads",16,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,101990,intel
+150,HP,70.0,5th Gen AMD Ryzen 5 5600H,"Hexa Core, 12 Threads",16,DDR4,512,SSD,4GB AMD Radeon RX 6500M Graphics,1,52990,amd
+149,Acer,79.0,13th Gen Intel Core i9 13900HX,"24 Cores (8P + 16E), 32 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,1,159990,nvidia
+652,Acer,60.0,5th Gen AMD Ryzen 5 5500U,"Hexa Core, 12 Threads",8,DDR4,512,SSD,AMD Radeon AMD,1,36990,amd
+830,LG,76.0,13th Gen Intel Core i7 1360P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,1024,SSD,4GB Nvidia RTX 3050,1,146990,nvidia
+667,Dell,69.32352941176471,13th Gen Intel Core i3 1305U,"5 Cores (1P + 4E), 6 Threads",8,DDR4,1024,SSD,Intel Integrated UHD,1,44990,intel
+355,Acer,67.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",12,DDR4,512,SSD,Intel Iris Xe Graphic,1,47990,intel
+474,Realme,69.32352941176471,11th Gen Intel Core i3 1115G4 ,"Dual Core, 4 Threads",8,LPDDR4x,256,SSD,Intel UHD Graphics,1,36999,intel
+332,Asus,88.0,13th Gen Intel Core i9 13900H,"14 Cores (6P + 8E), 20 Threads",16,DDR5,1024,SSD,6GB NVIDIA GeForce RTX 4050,1,159990,nvidia
+190,HP,67.0,5th Gen AMD Ryzen 5  5600H ,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB AMD Radeon RX 6500M Graphics,1,51990,amd
+126,HP,66.0,13th Gen Intel Core i5 1340p,"12 Cores (4P + 8E), 16 Threads",16,DDR4,512,SSD,Intel Integrated Intel Iris Xe Graphics,1,72990,intel
+858,HP,69.32352941176471,Intel Pentium Silver N6000,"Quad Core, 4 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,29999,intel
+624,Asus,73.0,12th Gen Intel Core i7 12650H,"10 Cores (6P + 4E), 16 Threads",16,DDR4,1024,SSD,4GB NVIDIA GeForce RTX 3050,1,87990,nvidia
+146,Lenovo,80.0,7th Gen AMD Ryzen 7 7735U,"Octa Core, 16 Threads",16,DDR5,1024,SSD,AMD Radeon Graphics,1,93990,amd
+854,Dell,78.0,13th Gen Intel Core i7 13650HX,14 Cores (6P + 8E),16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,1,156799,nvidia
+201,Dell,66.0,5th Gen AMD Ryzen 5 5625U,"Hexa Core, 12 Threads",8,DDR4,512,SSD,AMD Radeon Graphics,1,42434,amd
+625,Dell,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,36480,intel
+286,Asus,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Integrated Intel UHD Graphics,1,37980,intel
+300,Lenovo,64.0,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,LPDDR4,512,SSD,Intel Integrated UHD,1,53990,intel
+409,HP,71.0,11th Gen Intel Core i5 11400H ,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce GTX 1650,1,56990,nvidia
+125,HP,63.0,5th Gen AMD Ryzen 7   5700U,"Octa Core, 16 Threads",16,DDR4,512,SSD,AMD Radeon Radeon,1,49990,amd
+187,HP,70.0,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,1024,SSD,Intel Integrated Iris Xe,1,77889,intel
+207,Asus,64.0,12th Gen Intel Core i5 12500H,"12 Cores (4P + 8E), 16 Threads",16,DDR4,512,SSD,Intel Iris XE Graphics,1,72490,intel
+447,HP,69.32352941176471,5th Gen AMD Ryzen 5  5500U ,"Hexa Core, 12 Threads",16,DDR4,512,SSD,AMD Radeon Graphics,1,45890,amd
+253,Lenovo,89.0,13th Gen Intel Core i9 13900H,"14 Cores (6P + 8E), 20 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,1,194990,nvidia
+424,Lenovo,67.0,5th Gen AMD Ryzen 5  5600H,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce GTX 1650,1,63999,nvidia
+831,LG,76.0,13th Gen Intel Core i7 1360P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,1024,SSD,4GB Nvidia RTX 3050,1,142990,nvidia
+132,Asus,64.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel Iris Xe,1,46999,intel
+653,Asus,69.32352941176471,7th Gen AMD Ryzen 3 7320U,"Quad Core, 8 Threads",8,LPDDR5,512,SSD,AMD Radeon AMD,1,33990,amd
+411,HP,70.0,12th Gen Intel Core i5 12500H,"12 Cores (4P + 8E), 16 Threads",16,DDR4,512,SSD,Intel Integrated Iris Xe,1,83249,intel
+796,Lenovo,62.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel Iris Xe,1,67999,intel
+694,HP,67.0,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,512,SSD,Intel Integrated Iris Xe,1,77990,intel
+814,MSI,75.0,7th Gen AMD Ryzen 5 7535HS,"Hexa Core, 12 Threads",16,DDR5,512,SSD,6GB Nvidia GeForce RTX 4050,1,85490,nvidia
+226,HP,76.0,13th Gen Intel Core i7 13700H,"14 Cores (6P + 8E), 20 Threads",16,DDR4,1024,SSD,6GB NVIDIA GeForce RTX 3050,1,124999,nvidia
+657,Dell,69.32352941176471,13th Gen Intel Core i7 1355U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR5,1024,SSD,Intel Iris Xe Graphics,1,84990,intel
+816,MSI,77.0,7th Gen AMD Ryzen 7 7735HS,"Octa Core, 16 Threads",16,DDR5,1024,SSD,6GB Nvidia GeForce RTX 4050,1,95490,nvidia
+678,MSI,77.0,12th Gen Intel Core i7 12650H,"10 Cores (6P + 4E), 16 Threads",8,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,2,97990,nvidia
+819,Dell,70.0,12th Gen Intel Core i5 1240P,"12 Cores (4P + 8E), 16 Threads",16,DDR4,512,SSD,2GB NVIDIA GeForce MX570,1,80610,nvidia
+640,Lenovo,69.0,7th Gen AMD Ryzen 7 7730U,"Octa Core, 16 Threads",16,DDR4,512,SSD,AMD Integrated SoC,1,63990,amd
+752,Lenovo,69.32352941176471,4th Gen Intel Celeron N4020,"Dual Core, 2 Threads",8,DDR4,256,SSD,Intel Integrated UHD,1,24990,intel
+686,Lenovo,64.0,7th Gen AMD Ryzen 5 7530U,"Hexa Core, 12 Threads",16,DDR4,512,SSD,AMD Integrated SoC,1,58990,amd
+395,Asus,72.0,5th Gen AMD Ryzen 7 5800H,"Octa Core, 16 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,70990,nvidia
+866,Asus,69.32352941176471,Intel Celeron N4020,"Dual Core, 2 Threads",8,DDR4,256,SSD,Intel UHD Integrated,1,25990,intel
+525,Asus,65.0,7th Gen AMD Ryzen 5 7530U,"Hexa Core, 12 Threads",16,DDR4,1024,SSD,Intel Iris Xe Graphics,1,58990,intel
+274,Dell,60.0,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR5,1024,SSD,Intel Iris Xe Graphics,1,95640,intel
+737,HP,83.0,12th Gen Intel Core i7 12700H ,"14 Cores (6P + 8E), 20 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 3070 Ti ,1,234990,nvidia
+450,Dell,77.0,6th Gen AMD Ryzen 7  6800H,"Octa Core, 16 Threads",16,DDR5,512,SSD,4GB NVIDIA GeForce RTX 3050,1,83523,nvidia
+510,Xiaomi,70.0,5th Gen AMD Ryzen 7 5800H ,"Octa Core, 16 Threads",16,DDR4,512,SSD,AMD Radeon Graphics,1,59990,amd
+115,Lenovo,64.0,12th Gen Intel Core i7 1255U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,512,SSD,Intel Integrated Iris Xe,1,62990,intel
+239,Acer,69.32352941176471,Intel Celeron N4500,"Dual Core, 2 Threads",8,DDR4,128,SSD,Intel Integrated UHD,1,17990,intel
+778,HP,60.0,7th Gen AMD Ryzen 5 7520U,"Quad Core, 8 Threads",16,LPDDR5,512,SSD,AMD Radeon AMD,1,50990,amd
+623,Dell,69.32352941176471,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,1024,SSD,Intel Integrated UHD,1,65990,intel
+687,HP,67.0,12th Gen Intel Core i7 1250U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR4X,512,SSD,Intel Integrated Iris Xe,1,107190,intel
+382,Dell,69.32352941176471,5th Gen AMD Ryzen 5 5500U,"Hexa Core, 12 Threads",8,DDR4,512,SSD,AMD Radeon Graphics,1,38990,amd
+875,Acer,65.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce GTX 1650,1,50990,nvidia
+240,HP,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel Integrated UHD,1,38990,intel
+707,HP,69.32352941176471,3rd Gen AMD Athlon  3050U,"Dual Core, 2 Threads",4,DDR4,256,SSD,AMD Integrated,1,22990,amd
+692,Dell,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,36890,intel
+324,Asus,70.0,13th Gen Intel Core i5 13500H,"12 Cores (4P + 8E), 16 Threads",16,DDR4,512,SSD,4GB NVIDIA Geforce RTX 3050,1,93980,nvidia
+664,Acer,69.32352941176471,Intel Core i3 N305,"Octa Core, 8 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,39900,intel
+419,Gigabyte,73.0,12th Gen Intel Core i5 12500H,"12 Cores (4P + 8E), 16 Threads",16,DDR4,512,SSD,6GB NVIDIA GeForce RTX 3060,2,74990,nvidia
+802,Dell,60.0,7th Gen Amd Ryzen 5 7530U,"Hexa Core, 12 Threads",8,LPDDR5,512,SSD,AMD Radeon Graphics,1,57290,amd
+365,Samsung,66.0,13th Gen Intel Core i7 1355U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR4x,512,SSD,Intel Iris Xe Graphics,1,109990,intel
+265,Lenovo,63.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",16,LPDDR5,512,SSD,Intel UHD Graphics,1,61990,intel
+643,HP,69.0,7th Gen Amd Ryzen 5 7535HS,"Hexa Core, 12 Threads",8,DDR5,512,SSD,4GB NVIDIA GeForce RTX 2050,1,55990,nvidia
+648,Lenovo,65.0,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,47100,intel
+289,Asus,75.0,12th Gen Intel Core i7 12650H ,"10 Cores (6P + 4E), 16 Threads",16,DDR4,1024,SSD,4GB NVIDIA GeForce RTX 2050,1,89990,nvidia
+385,HP,69.32352941176471,7th Gen AMD Ryzen 3 7320U,"Quad Core, 8 Threads",8,LPDDR5,512,SSD,AMD Radeon AMD,1,34499,amd
+393,Asus,69.32352941176471,7th Gen AMD Ryzen 5 7520U,"Quad Core, 8 Threads",16,LPDDR5,512,SSD,AMD Radeon AMD,1,49990,amd
+231,Asus,75.0,7th Gen AMD Ryzen 9  7940HS,"Octa Core, 16 Threads",16,LPDDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,1,188752,nvidia
+849,Lenovo,69.32352941176471,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel Integrated UHD,1,51999,intel
+733,Fujitsu,73.0,13th Gen Intel Core i7 1360P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,512,SSD,Intel Iris Xe Graphics,2,89990,intel
+484,Dell,62.0,11th Gen Intel Core i5 1135G7,"Quad Core, 8 Threads",8,DDR4,256,SSD,Intel UHD Graphics,1,89999,intel
+354,Asus,72.0,5th Gen AMD Ryzen 7 5800H,"Octa Core, 16 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,79990,nvidia
+521,Dell,75.0,13th Gen Intel Core i7 13650HX,14 Cores (6P + 8E),16,DDR5,1024,SSD,6GB NVIDIA GeForce RTX 4050,1,136899,nvidia
+655,HP,78.0,7th Gen AMD Ryzen 9 7940HS,"Octa Core, 16 Threads",32,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4070,1,179490,nvidia
+880,HP,64.0,5th Gen AMD Ryzen 5 5600H,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,59990,nvidia
+828,Lenovo,63.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel Iris Xe Graphics,1,72500,intel
+807,Acer,69.32352941176471,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",8,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,51990,intel
+635,Gigabyte,71.0,13th Gen Intel Core i7 13620H,"10 Cores (6P + 4E), 16 Threads",16,DDR5,512,SSD,8GB NVIDIA GeForce RTX 4060,0,130000,nvidia
+765,HP,66.0,7th Gen AMD Ryzen 5 7530U,"Hexa Core, 12 Threads",16,LPDDR5,512,SSD,AMD Radeon AMD,1,77490,amd
+661,Dell,78.0,12th Gen Intel Core i9 12900H,"14 Cores (6P + 8E), 20 Threads",32,LPDDR5,1024,SSD,8GB NVIDIA GeForce RTX 3070 Ti,1,304990,nvidia
+758,MSI,65.0,12th Gen Intel Core i5 12450H ,"Octa Core (4P + 4E), 12 Threads",16,DDR5,512,SSD,4GB NVIDIA GeForce RTX 3050,2,69990,nvidia
+572,Asus,73.0,13th Gen Intel Core i9 13900H,"14 Cores (6P + 8E), 20 Threads",16,DDR4,1024,SSD,Integrated Intel Iris Xe Graphics,1,95689,intel
+853,HP,71.0,11th Gen Intel Core i5 11400H ,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce GTX 1650,1,66500,nvidia
+593,Lenovo,65.0,11th Gen Intel Core i5 11320H,"Quad Core, 8 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce GTX 2050,1,47990,nvidia
+87,Lenovo,64.0,13th Gen Intel Core i5 13420H,"Octa Core (4P + 4E), 12 Threads",8,DDR5,512,SSD,8GB NVIDIA GeForce RTX 4060,1,89999,nvidia
+249,Lenovo,69.32352941176471,AMD Athlon 7120U,"Dual Core, 2 Threads",8,LPDDR5,512,SSD,AMD Radeon 610M Graphics,1,26990,amd
+714,Dell,85.0,13th Gen Intel Core i9 13900HX,"24 Cores (8P + 16E), 32 Threads",32,DDR5,1024,SSD,12GB NVIDIA GeForce RTX 4080,1,323290,nvidia
+163,Asus,77.0,7th Gen AMD Ryzen 7 7735HS,"Octa Core, 16 Threads",16,DDR5,512,SSD,6GB NVIDIA GeForce RTX 4050,1,94990,nvidia
+540,Ultimus,69.32352941176471,Intel Celeron  N4020,"Dual Core, 2 Threads",4,DDR4,256,SSD,Intel Integrated UHD Graphics,1,14490,intel
+37,Lenovo,60.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",16,LPDDR5,1024,SSD,Intel Graphics,1,62990,intel
+556,Dell,69.32352941176471,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",8,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,62990,intel
+174,Asus,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel Iris Xe,1,39990,intel
+670,Dell,63.0,13th Gen Intel Core i7 1360P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,1024,SSD,Intel Iris Xe Graphics,1,98890,intel
+767,Lenovo,69.32352941176471,13th Gen Intel Core i3 1305U,"5 Cores (1P + 4E), 6 Threads",8,LPDDR5,512,SSD,Integrated Intel UHD Graphics,1,44000,intel
+759,Asus,64.0,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,512,SSD,Integrated Intel Iris Xe Graphics,1,61990,intel
+842,Lenovo,69.32352941176471,5th Gen AMD Ryzen 5 5500U,"Hexa Core, 12 Threads",8,DDR4,512,SSD,AMD Radeon AMD,1,41490,amd
+98,Dell,69.32352941176471,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,52990,intel
+579,Lenovo,69.32352941176471,7th Gen AMD Ryzen 5 7520U,"Quad Core, 8 Threads",8,LPDDR5,512,SSD,AMD Radeon 610M,1,40990,amd
+247,Lenovo,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,37990,intel
+590,Lenovo,69.0,7th Gen AMD Ryzen 5 7530U,"Hexa Core, 12 Threads",16,LPDDR4X,512,SSD,AMD Radeon AMD,1,61990,amd
+706,Lenovo,75.0,11th Gen Intel Core i5 1155G7,"Quad Core, 8 Threads",16,DDR4,1024,SSD,Intel Integrated,1,119888,intel
+471,Dell,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,1024,Hard-Disk,Intel Integrated,1,40250,intel
+569,Acer,65.0,11th Gen Intel Core i7 1165G7,"Quad Core, 8 Threads",16,DDR4,1024,SSD,Intel Integrated Iris Xe,1,49990,intel
+784,Dell,63.0,5th Gen AMD Ryzen 5 5500U,"Hexa Core, 12 Threads",8,DDR4,512,SSD,AMD Radeon Radeon Graphics,1,43890,amd
+211,Dell,69.32352941176471,11th Gen Intel Core i5 1135G7 ,"Quad Core, 8 Threads",8,DDR4,1024,Hard-Disk,Intel Iris Xe Graphics,1,52500,intel
+401,Asus,65.0,7th Gen AMD Ryzen 7 7730U,"Octa Core, 16 Threads",16,DDR4,512,SSD,AMD Radeon AMD,1,70990,amd
+406,Lenovo,69.32352941176471,AMD Ryzen 3 7320U,"Quad Core, 8 Threads",8,LPDDR5,512,SSD,AMD Radeon Graphics,1,32990,amd
+760,Asus,75.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",16,DDR4,512,SSD,6GB NVIDIA Geforce RTX 4050,1,89990,nvidia
+224,HP,64.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce RTX 2050,1,60990,nvidia
+5,Acer,62.0,12th Gen Intel Core i5 1240P,"12 Cores (4P + 8E), 16 Threads",8,DDR4,512,SSD,Intel Iris Xe Graphics,1,39990,intel
+658,Fujitsu,76.0,13th Gen Intel Core i7 1360p,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,1024,SSD,Intel Iris Xe Graphics,2,104990,intel
+801,Acer,69.32352941176471,Intel Core i3 N305,"Octa Core, 8 Threads",8,DDR4,256,SSD,Intel UHD Graphics,1,29980,intel
+628,Asus,72.0,12th Gen Intel Core i7 12650H,"10 Cores (6P + 4E), 16 Threads",16,DDR4,512,SSD,NVIDIA Geforce RTX,1,104990,nvidia
+562,MSI,89.0,13th Gen Intel Core i9 13950HX,24 Cores (8P + 16E),64,DDR5,2048,SSD,8GB NVIDIA RTX 3000 Ada,2,419990,nvidia
+741,HP,86.0,12th Gen Intel Core i7 12700H ,"14 Cores (6P + 8E), 20 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 3070 Ti ,1,254657,nvidia
+699,HP,77.0,13th Gen Intel Core i7 13700HX,"16 Cores (8P + 8E), 24 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,1,146599,nvidia
+101,Lenovo,69.32352941176471,AMD Athlon Pro 3045B,"Dual Core, 2 Threads",8,DDR4,256,SSD,AMD Radeon Graphics,1,18990,amd
+743,Lenovo,69.32352941176471,Intel Celeron  N4020 ,"Dual Core, 2 Threads",4,DDR4,256,SSD,Intel UHD Graphics 600,1,23990,intel
+589,Lenovo,69.32352941176471,13th Gen Intel Core i3 1305U,"5 Cores (1P + 4E), 6 Threads",8,LPDDR5,512,SSD,Intel UHD Graphics,1,44690,intel
+415,Asus,69.32352941176471,12th Gen Intel Core i3 1220P,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,40689,intel
+518,Gigabyte,77.0,12th Gen Intel Core i5 12500H,"12 Cores (4P + 8E), 16 Threads",8,DDR4,512,SSD,6GB NVIDIA GeForce RTX 4050,2,143700,nvidia
+49,Asus,78.0,12th Gen Intel Core i7 12700H,"14 Cores (6P + 8E), 20 Threads",16,DDR4,512,SSD,8GB NVIDIA GeForce RTX 4060,1,104990,nvidia
+34,Acer,77.0,12th Gen Intel Core i7 12650H,"10 Cores (6P + 4E), 16 Threads",16,DDR4,1024,SSD,8GB NVIDIA GeForce RTX 3070 Ti,1,96990,nvidia
+204,Asus,79.0,6th Gen AMD Ryzen 7 6800H ,"Octa Core, 16 Threads",16,DDR5,512,SSD,4GB NVIDIA GeForce RTX 3050 Ti,1,80900,nvidia
+137,Acer,69.32352941176471,7th Gen AMD Ryzen 3 7320U,"Quad Core, 8 Threads",8,LPDDR5,512,SSD,AMD Radeon Graphiics,1,27990,amd
+29,Dell,69.32352941176471,13th Gen Intel Core i7 1355U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,512,SSD,Intel UHD Graphics,1,70990,intel
+786,Lenovo,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel Iris Xe Graphics,1,35490,intel
+237,Lenovo,64.0,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR4X,512,SSD,Intel Integrated Iris Xe,1,76890,intel
+501,Samsung,71.0,12th Gen Intel Core i5 1240P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,102990,intel
+387,HP,69.32352941176471,11th Gen Intel Core i3 1115G4 ,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel Integrated UHD Graphics,1,33800,intel
+295,HP,71.0,13th Gen Intel Core i7 13700H,"14 Cores (6P + 8E), 20 Threads",16,DDR4,512,SSD,Intel Integrated Iris Xe,1,107763,intel
+427,Asus,62.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel Integrated UHD,1,54990,intel
+690,HP,71.0,13th Gen Intel Core i7 1365U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,231746,intel
+400,HP,69.0,7th Gen AMD Ryzen 7 7735U,"Octa Core, 16 Threads",16,LPDDR5,1024,SSD,AMD Radeon AMD,1,77990,amd
+608,Fujitsu,66.0,13th Gen Intel Core i5 1334U,"10 Cores (2P + 8E), 12 Threads",16,DDR5,512,SSD,Intel Iris Xe Graphics,2,64990,intel
+512,Microsoft,69.32352941176471,3rd Gen AMD Ryzen 5  3580U,"Quad Core, 8 Threads",8,DDR4,128,SSD,AMD Radeon Vega 9,1,60490,amd
+141,Samsung,82.0,13th Gen Intel Core i9 13900H,"14 Cores (6P + 8E), 20 Threads",32,LPDDR5,1024,SSD,NVIDIA GeForce RTX 4070,1,281990,nvidia
+64,Asus,67.0,12th Gen Intel Core i7 12650H,"10 Cores (6P + 4E), 16 Threads",16,DDR4,512,SSD,Intel Iris Xe,1,60990,intel
+482,Acer,61.0,8th Gen Intel Core i5 8250U,"Quad Core, 8 Threads",8,DDR3,512,SSD,Intel Integrated UHD 620,1,54490,intel
+663,Ultimus,69.32352941176471,10th Gen Intel Core i5 1035G4,"Quad Core, 8 Threads",8,DDR4,512,SSD,Intel Integrated Iris,1,28990,intel
+131,Acer,67.0,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 2050,1,54990,nvidia
+870,MSI,69.32352941176471,13th Gen Intel Core i9 13900H,"14 Cores (6P + 8E), 20 Threads",32,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4070,3,247999,nvidia
+536,Asus,69.32352941176471,7th Gen AMD Ryzen 5 7520U,"Quad Core, 8 Threads",16,LPDDR5,512,SSD,AMD Radeon AMD,1,44980,amd
+66,Asus,64.0,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",16,DDR4,512,SSD,Intel Integrated Intel UHD,1,35990,intel
+15,Asus,70.0,11th Gen Intel Core i5 11400H ,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce RTX 2050,1,53649,nvidia
+160,Asus,69.32352941176471,5th Gen AMD Ryzen 7 5800H,"Octa Core, 16 Threads",16,DDR4,512,SSD,AMD Radeon,1,56990,amd
+42,Samsung,62.0,12th Gen Intel Core i5 1235U ,"10 Cores (2P + 8E), 12 Threads",16,LPDDR4,512,SSD,Intel Integrated UHD,1,54990,intel
+506,Asus,69.32352941176471,10th Gen Intel Core i3 10110U ,"Dual Core, 4 Threads",4,DDR4,1024,Hard-Disk,Intel UHD Graphics,1,26500,intel
+388,Samsung,69.32352941176471,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR4x,512,SSD,Intel Iris Xe Graphics,1,74390,intel
+191,Samsung,69.32352941176471,13th Gen Intel Core i5 1340P,"12 Cores (4P + 8E), 16 Threads",8,LPDDR5,512,SSD,Intel Iris Xe Graphics,1,69990,intel
+779,HP,69.0,13th Gen Intel Core i7 1355U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR5,512,SSD,Intel Iris X Graphics,1,109990,intel
+223,Infinix,69.32352941176471,10th Gen Intel Core i5 1035G1,"Quad Core, 8 Threads",8,LPDDR4X,512,SSD,Intel Integrated UHD,1,59990,intel
+54,HP,70.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce GTX 1650,1,58990,nvidia
+344,MSI,72.0,5th Gen AMD Ryzen 7 5800H,"Octa Core, 16 Threads",16,DDR4,512,SSD,4GB AMD Radeon RX6500M,1,62990,amd
+764,HP,70.0,7th Gen AMD Ryzen 7 7730U,"Octa Core, 16 Threads",16,LPDDR5,512,SSD,AMD Radeon AMD,1,86490,amd
+735,HP,67.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",16,DDR5,512,SSD,4GB NVIDIA RTX A500 ,1,97705,nvidia
+740,HP,84.0,12th Gen Intel Core i7 12700H ,"14 Cores (6P + 8E), 20 Threads",16,DDR5,1024,SSD,6GB NVIDIA GeForce RTX 3060,1,172588,nvidia
+302,HP,60.0,7th Gen AMD Ryzen 5 7520U,"Quad Core, 8 Threads",16,LPDDR5,512,SSD,AMD Radeon AMD,1,48999,amd
+717,Dell,80.0,7th Gen Amd Ryzen 7 7745HX,"Octa Core, 16 Threads",16,DDR5,1024,SSD,8GB NVIDIA GEFORCE RTX 4060,1,199990,nvidia
+258,Asus,60.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,512,SSD,Intel Iris Xe Graphics,1,51390,intel
+742,LG,78.0,13th Gen Intel Core i7 1360P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,1024,SSD,Intel Iris Xe Graphics ,1,152499,intel
+472,Asus,72.0,10th Gen Intel Core i7 10870H,"Octa Core, 16 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce GTX 1650,1,59990,nvidia
+464,Acer,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,256,SSD,Intel Integrated UHD,1,31500,intel
+889,Asus,71.0,6th Gen AMD Ryzen 7 6800H,"Octa Core, 16 Threads",16,DDR,1024,SSD,6GB NVIDIA GeForce RTX 3060,1,110000,nvidia
+276,HP,63.0,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,1024,SSD,Intel Integrated Intel Iris Xe Graphics,1,72990,intel
+205,Asus,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel Integrated UHD Graphics,1,38990,intel
+165,Asus,72.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,77990,nvidia
+571,Asus,71.0,6th Gen AMD Ryzen 7  6800H,"Octa Core, 16 Threads",16,DDR5,1024,SSD,4GB NVIDIA GeForce RTX RTX 3050,1,91990,nvidia
+745,LG,72.0,7th Gen AMD Ryzen 5 7530U,"Hexa Core, 12 Threads",16,DDR4,512,SSD,AMD Radeon 7 Graphics,1,78299,amd
+410,Asus,69.32352941176471,11th Gen intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,34990,intel
+718,Gigabyte,77.0,12th Gen Intel Core i7 12700H,"14 Cores (6P + 8E), 20 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 3070Ti,2,189999,nvidia
+488,Lenovo,64.0,13th Gen Intel Core i7 1355U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR5,1024,SSD,Intel Iris Xe Graphics,1,221990,intel
+787,HP,77.0,6th Gen AMD Ryzen 7 6800H,"Octa Core, 16 Threads",32,DDR5,1024,SSD,4GB NVIDIA Quadro T600,1,137890,nvidia
+108,Zebronics,65.0,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel Integrated,1,33990,intel
+581,Dell,69.32352941176471,11th Gen Intel Core i5 1135G7,"Quad Core, 8 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,47990,intel
+398,Asus,70.0,7th Gen AMD Ryzen 7 7730U,"Octa Core, 16 Threads",16,LPDDR4X,512,SSD,AMD Radeon AMD,1,88990,amd
+1,HP,60.0,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,39900,intel
+836,AXL,69.32352941176471,Intel Celeron  N4020,"Dual Core, 2 Threads",4,DDR4,128,SSD,Intel Integrated UHD Graphics,1,12990,intel
+577,Lenovo,69.32352941176471,4th Gen AMD Ryzen 7 PRO 4750U,"Octa Core, 16 Threads",16,DDR4,512,SSD,AMD Radeon Graphics,1,90000,amd
+82,Acer,64.0,11th Gen Intel Core i5 1135G7,"Quad Core, 8 Threads",8,DDR4,512,SSD,Intel Iris XE Graphics ,1,38990,intel
+210,Xiaomi,64.0,11th Gen Intel Core i5 11300H ,"Quad Core, 8 Threads",8,DDR4,512,SSD,Intel Iris Xe Graphics,1,45989,intel
+36,HP,75.0,11th Gen Intel Core i5 11400H ,"Hexa Core, 12 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce GTX 1650,1,59990,nvidia
+791,Asus,77.0,12th Gen Intel Core i7 12650H,"10 Cores (6P + 4E), 16 Threads",16,DDR4,512,SSD,6GB NVIDIA Geforce RTX 4050,1,94990,nvidia
+524,Acer,69.32352941176471,7th Gen AMD Ryzen 5 7520U,"Quad Core, 8 Threads",8,LPDDR5,512,SSD,AMD Radeon AMD,1,33990,amd
+436,HP,71.0,5th Gen AMD Ryzen 5  5600H ,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,63490,nvidia
+463,HP,69.32352941176471,5th Gen AMD Ryzen 5 5625U ,"Hexa Core, 12 Threads",8,DDR4,512,SSD,AMD Radeon Graphics,1,51573,amd
+373,HP,60.0,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,37990,intel
+93,HP,72.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,72999,nvidia
+346,MSI,69.32352941176471,13th Gen Intel Core i9 13980HX,"24 Cores (8P + 16E), 32 Threads",64,DDR5,2048,SSD,12GB NVIDIA GeForce RTX 4080,2,420000,nvidia
+580,Lenovo,62.0,5th Gen AMD Ryzen 5  5500H,"Quad Core, 8 Threads",8,DDR4,512,SSD,4GB  NVIDIA GeForce RTX 2050,1,50990,nvidia
+352,Asus,69.32352941176471,7th Gen AMD Ryzen 3 7320U,"Quad Core, 8 Threads",8,LPDDR5,512,SSD,AMD Radeon AMD,1,33980,amd
+792,MSI,67.0,10th Gen Intel Core i7 10750H ,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce GTX 1650,1,83500,nvidia
+248,Lenovo,60.0,6th Gen AMD Ryzen 5 6600H,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce RTX 3050,1,58990,nvidia
+14,Lenovo,69.32352941176471,7th Gen AMD Ryzen 3 7320U,"Quad Core, 8 Threads",8,LPDDR5,512,SSD,AMD Radeon Graphics,1,29990,amd
+322,Asus,78.0,13th Gen Intel Core i7 13650HX,14 Cores (6P + 8E),16,DDR5,1024,SSD,6GB NVIDIA GeForce RTX 4050,1,142990,nvidia
+616,Lenovo,76.0,13th Gen Intel Core i7 1360P,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,512,SSD,Integrated Intel Iris Xe Graphics,1,111490,intel
+396,Acer,71.0,7th Gen AMD Ryzen 5 7535HS,"Hexa Core, 12 Threads",8,DDR5,512,SSD,4GB NVIDIA GeForce RTX 3050,1,64990,nvidia
+280,Asus,75.0,12th Gen Intel Core i7 12700H,"14 Cores (6P + 8E), 20 Threads",16,LPDDR5,512,SSD,Intel Integrated Iris Xe,1,94990,intel
+170,Acer,75.0,13th Gen Intel Core i7 13700HX,"16 Cores (8P + 8E), 24 Threads",16,DDR5,512,SSD,6GB NVIDIA GeForce RTX 4050,1,104990,nvidia
+885,Dell,75.0,13th Gen Intel Core i7 13650HX,14 Cores (6P + 8E),16,DDR5,512,SSD,6GB NVIDIA GeForce RTX 4050,1,125699,nvidia
+662,Asus,69.32352941176471,7th Gen AMD Ryzen 3 7320U,"Quad Core, 8 Threads",8,LPDDR5,512,SSD,AMD Radeon AMD,1,33990,amd
+834,Lenovo,62.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,1024,SSD,Integrated Intel UHD Graphics,1,63999,intel
+496,HP,69.32352941176471,5th Gen AMD Ryzen 5  5625U,"Hexa Core, 12 Threads",16,DDR4,512,SSD,AMD Radeon AMD,1,55990,amd
+874,Lenovo,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel Integrated UHD,1,34390,intel
+520,Dell,69.32352941176471,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,1024,SSD,Intel UHD Graphics,1,71990,intel
+250,Asus,70.0,13th Gen Intel Core i5 13450HX,"10 Cores (6P + 4E), 16 Threads",16,DDR5,1024,SSD,6GB NVIDIA GeForce RTX 3050,1,94990,nvidia
+582,Dell,69.32352941176471,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",16,DDR4,512,SSD,Intel Integrated Graphics,1,59990,intel
+578,Lenovo,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,38390,intel
+702,HP,73.0,7th Gen AMD Ryzen 7 7840HS,"Octa Core, 16 Threads",16,DDR5,512,SSD,8GB NVIDIA GeForce RTX 4060,1,128599,nvidia
+193,Asus,67.0,5th Gen AMD Ryzen 5 5600H,"Hexa Core, 12 Threads",16,DDR4,512,SSD,AMD Radeon Vega 7,1,50400,amd
+798,Dell,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel UHD,1,52998,intel
+715,Dell,65.0,5th Gen AMD Ryzen 7 5825U,"Octa Core, 16 Threads",16,DDR4,512,SSD,AMD Radeon Radeon,1,67990,amd
+487,Lenovo,69.0,12th Gen Intel Core i7 1260P,"12 Cores (4P + 8E), 16 Threads",16,DDR4,1024,SSD,Intel UHD Graphics,3,106990,intel
+697,MSI,89.0,13th Gen Intel Core i9 13980HX,"24 Cores (8P + 16E), 32 Threads",32,DDR5,1024,SSD,12GB NVIDIA GeForce RTX 4080,2,284990,nvidia
+526,MSI,71.0,13th Gen Intel Core i7 13700H,"14 Cores (6P + 8E), 20 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4070,2,154990,nvidia
+60,Lenovo,67.0,13th Gen Intel Core i7 13620H,"10 Cores (6P + 4E), 16 Threads",16,DDR5,512,SSD,6GB NVIDIA GeForce RTX 4050,1,96990,nvidia
+486,Acer,64.0,11th Gen Intel Core i5 1155G7,"Quad Core, 8 Threads",16,DDR4,1024,SSD,Intel Iris Xe Graphics,1,45999,intel
+576,Asus,69.32352941176471,5th Gen AMD Ryzen 5  5600H,"Hexa Core, 12 Threads",16,DDR4,1024,SSD,AMD Radeon Graphics,1,65391,amd
+763,HP,66.0,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,LPDDR5,512,SSD,Intel Integrated Iris Xe,1,94990,intel
+259,HP,69.32352941176471,13th Gen Intel Core i5 1335U,"10 Cores (2P + 8E), 12 Threads",16,DDR4-,1024,SSD,Intel Integrated Intel Iris Xe Graphics,1,76900,intel
+23,HP,64.0,11th Gen Intel Core i5 1135G7 ,"Quad Core, 8 Threads",16,DDR4,512,SSD,Intel Iris Xe Graphics,1,49580,intel
+320,Asus,73.0,13th Gen Intel Core i9 13900H,"14 Cores (6P + 8E), 20 Threads",16,LPDDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,1,209990,nvidia
+470,Dell,69.32352941176471,11th Gen Intel Core i5 1135G7,"Quad Core, 8 Threads",8,DDR4,512,SSD,Intel Iris Xe Graphics,1,49990,intel
+164,Asus,77.0,13th Gen Intel Core i9 13980HX,"24 Cores (8P + 16E), 32 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,1,179990,nvidia
+283,Lenovo,75.0,7th Gen AMD Ryzen 7 7840HS,"Octa Core, 16 Threads",16,DDR5,512,SSD,8GB NVIDIA GeForce RTX 4060,1,109990,nvidia
+195,Dell,69.32352941176471,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,1024,Hard-Disk,Intel Iris Xe Graphics,1,50990,intel
+394,Asus,69.32352941176471,7th Gen AMD Ryzen 3 7320U,"Quad Core, 8 Threads",8,LPDDR5,512,SSD,AMD Radeon AMD,1,33199,amd
+821,Dell,69.32352941176471,13th Gen Intel Core i7 13700H,"14 Cores (6P + 8E), 20 Threads",32,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4060,1,303490,nvidia
+422,Lenovo,69.32352941176471,5th Gen AMD Ryzen 5 5500U,"Hexa Core, 12 Threads",8,DDR4,512,SSD,AMD Radeon Graphics,1,35490,amd
+503,HP,69.32352941176471,5th Gen AMD Ryzen 3  5300U,"Quad Core, 8 Threads",8,DDR4,512,SSD,AMD Radeon AMD,1,33999,amd
+350,Lenovo,69.32352941176471,12th Gen Intel Core i3 1215U,"Hexa Core (2P + 4E), 8 Threads",8,DDR4,512,SSD,Intel Integrated UHD,1,33590,intel
+785,Ninkear,76.0,7th Gen AMD Ryzen 7 7735HS,"Octa Core, 16 Threads",32,DDR5,2048,SSD,AMD Radeon 680M,1,79999,amd
+315,Lenovo,79.0,13th Gen Intel Core i7 13700H,"14 Cores (6P + 8E), 20 Threads",32,DDR5,1024,SSD,16GB NVIDIA GeForce RTX 4090,1,172990,nvidia
+677,MSI,77.0,12th Gen Intel Core i7 12650H,"10 Cores (6P + 4E), 16 Threads",16,DDR4,512,SSD,8GB NVIDIA GeForce RTX 4060,2,94990,nvidia
+133,Asus,65.0,13th Gen Intel Core i5 13500H,"12 Cores (4P + 8E), 16 Threads",16,LPDDR5,512,SSD,Intel Integrated Iris Xe,1,83990,intel
+679,MSI,83.0,13th Gen Intel Core i9 13900H,"14 Cores (6P + 8E), 20 Threads",16,DDR5,1024,SSD,8GB NVIDIA GeForce RTX 4070,2,179990,nvidia
+102,Asus,60.0,11th Gen Intel Core i5 1135G7,"Quad Core, 8 Threads",8,DDR4,512,SSD,Intel Integrated Iris Xe,1,38990,intel
+381,Dell,63.0,11th Gen Intel Core i5 1135G7,"Quad Core, 8 Threads",16,DDR4,512,SSD,Intel Graphics,1,52990,intel
+89,Asus,69.32352941176471,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel Integrated Intel UHD,1,30990,intel
+467,Lenovo,69.32352941176471,5th Gen AMD Ryzen 5  5500U,"Hexa Core, 12 Threads",8,DDR4,512,SSD,AMD Radeon,1,36990,amd
+337,Dell,69.32352941176471,5th Gen AMD Ryzen 5 5500U,"Hexa Core, 12 Threads",8,DDR4,512,SSD,AMD Radeon Graphics,1,37990,amd
+221,Lenovo,69.32352941176471,AMD Athlon Silver 7120U,"Dual Core, 2 Threads",8,LPDDR5,512,SSD,AMD Radeon 610M,1,25490,amd
+477,Vaio,69.32352941176471,11th Gen Intel Core i5 1135G7,"Quad Core, 8 Threads",8,DDR4,512,SSD,Intel Iris Xe Graphics,2,39990,intel
+124,Chuwi,69.32352941176471,10th Gen Intel Core i3 1005G1,"Dual Core, 4 Threads",8,DDR4,512,SSD,Intel UHD Graphics,1,23990,intel
+630,Asus,69.32352941176471,Intel Celeron N4500,"Dual Core, 2 Threads",4,LPDDR4X,64,SSD,Intel Integrated UHD,1,27990,intel
+22,Acer,72.0,12th Gen Intel Core i5 12450H,"Octa Core (4P + 4E), 12 Threads",16,DDR4,512,SSD,4GB NVIDIA GeForce RTX 2050,1,54990,nvidia
+716,MSI,65.0,12th Gen Intel Core i5 1240P,"12 Cores (4P + 8E), 16 Threads",8,LPDDR5,512,SSD,Intel Integrated Iris Xe,2,82990,intel
+73,Dell,62.0,5th Gen AMD Ryzen 3 5425U,"Quad Core, 8 Threads",8,DDR4,512,SSD,AMD Radeon Radeon Graphics,1,36990,amd
+109,Zebronics,66.0,12th Gen Intel Core i5 1235U,"10 Cores (2P + 8E), 12 Threads",8,DDR4,512,SSD,Intel Integrated,1,39990,intel
+277,MSI,69.0,11th Gen Intel Core i5 11260H,"Hexa Core, 12 Threads",8,DDR4,512,SSD,4GB NVIDIA GeForce RTX 2050,2,47990,nvidia
+876,HP,69.32352941176471,Intel Celeron  N4500,"Dual Core, 2 Threads",8,DDR4,512,SSD,Intel Integrated UHD Graphics,1,28490,intel
+444,HP,60.0,11th Gen Intel Core i3 1115G4,"Dual Core, 4 Threads",8,DDR4,1024,Hard-Disk,Intel UHD Graphics,1,35999,intel
+105,iBall,69.32352941176471,Intel Atom Quad Core Z3735F,Quad Core,2,DDR3,32,Hard-Disk,Intel HD Graphics,1,9999,intel
